@@ -1,0 +1,31 @@
+FROM python:3.12-slim
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ca-certificates \
+    curl \
+    poppler-utils \
+    xz-utils \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install Typst CLI for deterministic PDF rendering (R-14, D-6)
+RUN curl -fsSL https://github.com/typst/typst/releases/download/v0.12.0/typst-x86_64-unknown-linux-musl.tar.xz \
+    | tar -xJ --strip-components=1 -C /usr/local/bin typst-x86_64-unknown-linux-musl/typst
+
+COPY --from=ghcr.io/astral-sh/uv:0.5.11 /uv /uvx /bin/
+
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --no-install-project
+
+COPY engine ./engine
+COPY apps/api ./apps/api
+COPY config ./config
+COPY taxonomy ./taxonomy
+COPY templates ./templates
+COPY eval ./eval
+COPY tests ./tests
+
+EXPOSE 8000
+
+CMD ["uv", "run", "--no-sync", "uvicorn", "apps.api.app.main:app", "--host", "0.0.0.0", "--port", "8000"]
