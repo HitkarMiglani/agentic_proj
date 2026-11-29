@@ -1,0 +1,8 @@
+# Skill-group display order per job family (F-20 rank_family). "default" applies to unknown families.
+families:
+  backend: [languages, frameworks, databases, cloud, devops, practices, data, ml]
+  data: [languages, data, databases, cloud, ml, frameworks, devops, practices]
+  devops: [devops, cloud, languages, practices, databases, frameworks, data, ml]
+  frontend: [languages, frameworks, practices, devops, cloud, databases, data, ml]
+  ml: [ml, languages, data, frameworks, cloud, databases, devops, practices]
+  default: [languages, frameworks, databases, cloud, devops, data, ml, practices]

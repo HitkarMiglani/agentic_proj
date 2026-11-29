@@ -1,0 +1,46 @@
+skills:
+  - {slug: python, name: Python, group: languages, aliases: [py, python3]}
+  - {slug: java, name: Java, group: languages, aliases: [jdk]}
+  - {slug: javascript, name: JavaScript, group: languages, aliases: [js, ecmascript]}
+  - {slug: typescript, name: TypeScript, group: languages, aliases: [ts]}
+  - {slug: go, name: Go, group: languages, aliases: [golang]}
+  - {slug: rust, name: Rust, group: languages, aliases: []}
+  - {slug: csharp, name: C#, group: languages, aliases: [c sharp, c-sharp]}
+  - {slug: cpp, name: C++, group: languages, aliases: [cpp, cplusplus]}
+  - {slug: sql, name: SQL, group: languages, aliases: [structured query language]}
+  - {slug: r, name: R, group: languages, aliases: [r language]}
+  - {slug: fastapi, name: FastAPI, group: frameworks, aliases: [fast api]}
+  - {slug: django, name: Django, group: frameworks, aliases: []}
+  - {slug: flask, name: Flask, group: frameworks, aliases: []}
+  - {slug: spring, name: Spring Boot, group: frameworks, aliases: [spring, springboot]}
+  - {slug: react, name: React, group: frameworks, aliases: [reactjs, react.js]}
+  - {slug: nextjs, name: Next.js, group: frameworks, aliases: [next, nextjs]}
+  - {slug: nodejs, name: Node.js, group: frameworks, aliases: [node, nodejs]}
+  - {slug: dotnet, name: .NET, group: frameworks, aliases: [dotnet, dot net, asp.net]}
+  - {slug: postgresql, name: PostgreSQL, group: databases, aliases: [postgres, psql, pg]}
+  - {slug: mysql, name: MySQL, group: databases, aliases: []}
+  - {slug: mongodb, name: MongoDB, group: databases, aliases: [mongo]}
+  - {slug: redis, name: Redis, group: databases, aliases: []}
+  - {slug: elasticsearch, name: Elasticsearch, group: databases, aliases: [elastic, es]}
+  - {slug: kafka, name: Kafka, group: data, aliases: [apache kafka]}
+  - {slug: spark, name: Spark, group: data, aliases: [apache spark, pyspark]}
+  - {slug: airflow, name: Airflow, group: data, aliases: [apache airflow]}
+  - {slug: dbt, name: dbt, group: data, aliases: []}
+  - {slug: pandas, name: Pandas, group: data, aliases: []}
+  - {slug: numpy, name: NumPy, group: data, aliases: []}
+  - {slug: pytorch, name: PyTorch, group: ml, aliases: [torch]}
+  - {slug: tensorflow, name: TensorFlow, group: ml, aliases: [tf]}
+  - {slug: scikit-learn, name: scikit-learn, group: ml, aliases: [sklearn, scikit learn]}
+  - {slug: llm, name: LLMs, group: ml, aliases: [large language models, llm]}
+  - {slug: docker, name: Docker, group: devops, aliases: [containers, dockerfile]}
+  - {slug: kubernetes, name: Kubernetes, group: devops, aliases: [k8s, kube]}
+  - {slug: terraform, name: Terraform, group: devops, aliases: []}
+  - {slug: github-actions, name: GitHub Actions, group: devops, aliases: [gh actions]}
+  - {slug: jenkins, name: Jenkins, group: devops, aliases: []}
+  - {slug: aws, name: AWS, group: cloud, aliases: [amazon web services]}
+  - {slug: azure, name: Azure, group: cloud, aliases: [microsoft azure]}
+  - {slug: gcp, name: GCP, group: cloud, aliases: [google cloud, google cloud platform]}
+  - {slug: rest, name: REST APIs, group: practices, aliases: [restful, rest api, rest apis]}
+  - {slug: graphql, name: GraphQL, group: practices, aliases: []}
+  - {slug: ci-cd, name: CI/CD, group: practices, aliases: [cicd, ci cd, continuous integration]}
+  - {slug: microservices, name: Microservices, group: practices, aliases: [micro services]}

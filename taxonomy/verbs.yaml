@@ -1,0 +1,7 @@
+# Action verbs with strength: 1 = supported, 2 = did, 3 = led. Used by fact validation and V3.
+verbs:
+  1: [assisted, contributed, helped, supported, participated, collaborated, shadowed]
+  2: [analyzed, automated, built, configured, created, delivered, deployed, designed, developed,
+      implemented, improved, integrated, launched, maintained, migrated, optimized, reduced,
+      refactored, tested, wrote, engineered, monitored, documented, containerized, scaled]
+  3: [architected, drove, established, founded, led, managed, owned, spearheaded, directed, mentored]

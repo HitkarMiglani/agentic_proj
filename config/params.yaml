@@ -1,0 +1,33 @@
+version: 1
+beta: 0.4
+mu: 2.0
+c0: 0.2
+theta: 0.5
+epsilon: 0.01
+bullets_per_group: 4
+g_max: 6
+duplicate_threshold: 0.92
+alias_fuzzy_ratio: 92
+importance_must: 1.0
+importance_nice: 0.5
+repetition_bonus: 1.25
+repetition_min_mentions: 2
+bm25_k1: 1.5
+bm25_b: 0.75
+topk_publications: 2
+topk_certificates: 3
+topk_achievements: 2
+topk_min_score: 0.2
+rewrite_temperature: 0.2
+rewrite_candidates: 3
+fit_loop_iterations: 3
+
+# Layout constants (not in Appendix A); calibrated against templates/resume.typ in stage 5.
+chars_per_line: 100
+lines_per_page: 56
+line_cost_factor: 1.1
+line_cost_cap: 2
+group_header_lines: 1
+header_lines: 3
+section_heading_lines: 1
+education_lines_each: 1
