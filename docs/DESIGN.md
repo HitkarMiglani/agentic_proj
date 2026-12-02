@@ -1,8 +1,8 @@
-# KnapResume v1 — Experience Design Standard
+# KnapResume v2 — Editorial Studio Design Standard
 
-This document designs how KnapResume should *feel*, then derives every color, font, size, page and position from that feeling. Each rule names the effect it has on the person using it. A choice with no stated effect does not belong in the product.
+This document defines how KnapResume should *feel*, then derives every surface, color, font, size, layout and component from that feeling. Each rule names the effect it has on the person using it. A choice with no stated effect does not belong in the product.
 
-Scope: the web app of Build Plan Phase 8. The UI calls the API only and holds no scoring logic. Tokens live in one file (`apps/web/styles/tokens.css`, mirrored in the Tailwind config); no color or size appears anywhere else.
+Scope: the web app in `apps/web/`. The UI calls the API only and holds no scoring or selection logic. All design tokens live in `apps/web/src/styles/tokens.css` and are consumed by `apps/web/src/styles.css`; no raw hex color or arbitrary spacing value appears in components.
 
 **Evidence note.** Rules are tagged **[solid]** (well-replicated: legibility, working memory, motor targeting, contrast), **[likely]** (consistent findings, context-dependent) or **[assumption]** (a design bet, common in practice but weakly evidenced, e.g. what a specific hue "means"). Color-emotion links are culture- and context-dependent, so no color is allowed to carry meaning alone. Assumptions are checked in user testing before release (§11).
 
@@ -36,27 +36,31 @@ Anti-goals (explicitly rejected): gamification, confetti, streaks, urgency color
 
 ---
 
-## 3. Color
+## 3. Color and surface architecture
 
 ### 3.1 The palette
 
 | Role | Name | Hex | Effect on the person |
 | --- | --- | --- | --- |
-| Parent 1 | **Deep Ink** | `#1B2A41` | Dark blue-black reads as stable and serious [likely: blue is the most widely preferred hue and is associated with trust across many cultures]. Used on text and anchors, it gives structure without the harshness of pure black. |
+| Parent 1 | **Deep Ink** | `#1B2A41` | Dark blue-black reads as stable and serious [likely: blue is the most widely preferred hue and is associated with trust across many cultures]. Used on text, primary actions, and the editorial rail (`#162235`), it gives structure without the harshness of pure black. |
 | Parent 2 | **Sage Teal** | `#2F6F6A` | Muted blue-green sits between calm and growth. Low saturation keeps arousal low [likely: saturated, warm colors raise arousal]; it signals "progress and agreement" for selected, matched and healthy states. [assumption on the meaning] |
-| Accent | **Aged Brass** | `#A67C37` | A warm, desaturated gold gives a note of craft and quiet value (the feel of a fountain pen or a library fixture). Used rarely so it reads as *earned*, not decorative. [assumption] |
-| Ground | **Paper** | `#F7F4EE` | Warm off-white lowers glare against pure white and echoes real paper, which supports the sense of a document being crafted [solid for glare reduction; assumption for warmth]. |
-| Surface | **Card** | `#FFFFFF` | Pure white is used only inside cards and the PDF preview, so the *work* is the brightest thing on screen and draws the eye. [likely: eyes go to highest luminance contrast] |
-| Line | **Hairline** | `#DDD7CA` | Warm grey dividers separate without shouting. |
-| Text | **Ink** `#1B2A41`, **Muted** `#5A6270` | Body text is the Ink color at 13.9:1 contrast on Paper, well above the 4.5:1 minimum [solid]. Muted is for helper text only (5.3:1). |
+| Accent | **Aged Brass** | `#A67C37` | A warm, desaturated gold gives a note of craft and quiet value (the feel of a fountain pen or a library fixture). Used purposefully so it reads as *earned*, not decorative. [assumption] |
+| Surface 1 | **Paper** | `#F5F2EB` | Warm off-white lowers glare against pure white and echoes real paper, supporting the sense of a document being crafted [solid for glare reduction; assumption for warmth]. |
+| Surface 2 | **Paper Recessed** | `#EAE5DA` | A slightly deeper warm linen used for the drafting mat behind the resume preview, segmented control wells, and secondary inset bands — creating physical depth without heavy shadows. |
+| Surface 3 | **Card Subtle** | `#FAF8F4` | Soft elevated tint for table headers, card footers, and quiet summary strips. |
+| Surface 4 | **Card** | `#FFFFFF` | Pure white is reserved for primary content cards and the A4 resume sheet, so the *work* is the brightest thing on screen and draws the eye [likely: eyes go to highest luminance contrast]. |
+| Line | **Hairline** | `#DDD7CA` | Warm grey dividers separate without shouting. Stronger interactive borders use `#C7BFAF`; subtle inner dividers use `#EAE5DC`. |
+| Text | **Ink** `#1B2A41`, **Muted** `#5A6270` | Body text is Ink at 13.7:1 contrast on Paper, well above the 4.5:1 minimum [solid]. Muted is for helper and metadata text (5.2:1). |
 
-Tints: `ink-700 #34445E` (hover on ink), `teal-800 #245A56` (hover on teal), `teal-50 #E4EFED` (selected and matched backgrounds), `brass-100 #F3EAD6` (pinned background), `brass-700 #7A5A22` (the only brass allowed for text).
+Tints and dark-rail tokens:
+- Dark rail: `rail #162235`, `rail-elevated #1E2E47`, `rail-line #263854`, `rail-muted #9AA8BD`.
+- Interactive tints: `ink-700 #2A3D5A` (hover on ink), `teal-800 #245A56` (hover on teal), `teal-50 #E6F1EF` (matched/selected surfaces), `teal-100 #CFE4E0` (matched border), `brass-100 #F5ECD8` (pinned surface), `brass-200 #E3CFA4` (pinned border), `brass-700 #7A5A22` (the only brass allowed for text).
 
 ### 3.2 Proportions (the physical effect of balance)
 
 - **70% Paper and white, 25% Ink and Teal, 5% Brass.** A mostly quiet field means the few colored items carry signal, and the eye is not tired by competing hues [solid: salience requires contrast against a quiet background].
-- **Exactly one brass element per screen at most.** A single warm point gives the eye a place to rest and reads as "this matters" (the pin, the indexed mark, the active tab). Two or more turn into decoration and lose meaning.
-- **Teal is for the person's agreement and progress** (selected, matched, covered). **Ink is for structure and the main action.** Never swap them, so the person learns the code without being taught.
+- **Brass is reserved for craft and "you are here" markers** (brand emblem, active nav bar, active tab underline, indexed badge, pinned bullet). Keep it under 5% of the viewport so it never turns into decoration.
+- **Teal is for the person's agreement and progress** (selected, matched, covered, profile steps completed). **Ink is for structure and the main action.** Never swap them, so the person learns the code without being taught.
 
 ### 3.3 Status colors (kept apart from the brand)
 
@@ -91,22 +95,23 @@ Self-host all fonts. A font CDN would reveal that this person is using a resume 
 
 ### Scale (each size has a job)
 
-| Token | Size / line | Weight | Effect |
+| Token | Size / line | Weight / tracking | Effect |
 | --- | --- | --- | --- |
-| `display` | 32 / 40 | Serif 600 | One per page. Anchors where the person is; its size gives hierarchy without needing a loud color. |
-| `h2` | 24 / 32 | Serif 600 | Section break; slows the eye at natural pauses. |
-| `h3` | 18 / 28 | Inter 600 | Card titles; scannable. |
-| `body` | 16 / 24 | Inter 400 | Default. 16 px with 1.5 line height is a comfortable reading size [solid]. |
-| `body-sm` | 14 / 20 | Inter 400 | Tables and helper text. Lower prominence for secondary detail. |
-| `label` | 14 / 20 | Inter 500 | Field labels and buttons; medium weight says "this is a handle, not content". |
-| `caption` | 12 / 16 | Inter 500 | Badges only; never for anything the person must read to proceed. |
+| `display` | 32 / 40 | Serif 600, `-0.025em` | One per page. Tight editorial tracking gives authority and anchors where the person is without needing a loud color. |
+| `h2` | 22 / 30 | Serif 600, `-0.015em` | Section break and modal titles; slows the eye at natural pauses. |
+| `h3` | 17 / 24 | Inter 600, `-0.01em` | Card titles; crisp and scannable. |
+| `body` | 15.5 / 24 | Inter 400 | Default. Comfortable reading size with generous line height [solid]. |
+| `body-sm` | 14 / 20 | Inter 400 | Tables, card metadata, and helper text. Lower prominence for secondary detail. |
+| `label` | 13.5 / 20 | Inter 500 | Field labels and buttons; medium weight says "this is a handle, not content". |
+| `eyebrow` | 12.5 / 16 | Inter 500, `+0.02em` | Quiet section kicker above headings or sidebar nav groups (sentence case, never ALL CAPS). |
+| `caption` | 12 / 16 | Inter 500 | Badges, counters and status pills; never for long prose. |
 
 Rules and their effect:
 - **Inputs are 16 px minimum.** Smaller sizes cause involuntary zoom on phones and a feeling of the page "jumping".
 - **Line length 60–75 characters.** Beyond that, readers lose their place when returning to the next line [solid].
 - **Sentence case, never ALL CAPS.** Capitals read as shouting and slow reading by removing word shapes [solid].
-- **No italics for emphasis in UI**; italics are used only to show a quotation of the person's *original* wording, so italic always means "this is what you wrote".
-- **Tabular figures in tables** so numbers line up and can be compared without effort.
+- **No italics for emphasis in UI**; italics (`font-style: italic`) are used only to show a quotation of the person's *original* wording, so italic always means "this is what you wrote".
+- **Tabular figures (`font-variant-numeric: tabular-nums`)** on all weights, counts, dates and percentages so numbers align cleanly.
 
 ---
 
@@ -114,11 +119,11 @@ Rules and their effect:
 
 | Choice | Rule | Effect |
 | --- | --- | --- |
-| **Whitespace** | Spacing scale 4, 8, 12, 16, 24, 32, 48, 64 px only. Cards use 24 px padding; sections 48 px apart. | Generous space lowers perceived load and reads as calm and confident. Crowding reads as pressure. Grouping by proximity tells the brain which items belong together without lines [solid: Gestalt proximity]. |
-| **Corner radius** | 8 px on inputs and buttons, 14 px on cards and modals. | Softly rounded corners read as friendly and safe; sharp corners read as hard and clinical. Large radii (pills) are reserved for badges so they look like labels, not buttons. |
-| **Borders and shadows** | 1 px Hairline; one card shadow `0 1px 2px rgba(27,42,65,.06)`; one modal shadow. | Shadows are faint so the page feels *flat and stable*. A big shadow implies floating, which feels temporary and unsettled. |
-| **Motion** | 150 ms ease-out on hover and focus; 250 ms for panels. Nothing loops, bounces or pulses. Honor `prefers-reduced-motion`. | Short, soft motion confirms an action and tells the eye what changed [solid]. Looping motion pulls attention away from the task and raises stress. |
-| **Density** | Row height 48 px in tables; button height 40 px. | Targets are large enough to hit without precision (Fitts's law) [solid], so the hand never feels clumsy. |
+| **Whitespace** | Spacing scale 4, 8, 12, 16, 20, 24, 32, 48, 64 px only. Cards use 24 px padding; sections 32–48 px apart. | Generous space lowers perceived load and reads as calm and confident. Grouping by proximity tells the brain which items belong together without heavy boxes [solid: Gestalt proximity]. |
+| **Corner radius** | 8 px on inputs, buttons and chips; 12–14 px on cards and panels; 16 px on modals and the drafting mat. | Softly rounded corners read as refined and approachable. Pill radii (`999px`) are reserved for status badges and filter pills so they look distinct from buttons. |
+| **Borders and elevation** | 1 px Hairline borders plus a 4-step quiet elevation ladder: `shadow-xs` (buttons/inputs), `shadow-sm` (cards), `shadow-paper` (multi-layered realistic sheet shadow for the A4 resume preview), `shadow-modal` (dialogs). | Subtle layered elevation gives tactile realism to the document without flashy floating effects. |
+| **Motion** | 150 ms ease-out on hover, border and focus transitions; 220 ms for panels and drawer open/close; subtle `translateY(1px)` press feedback on buttons. Nothing loops, bounces or pulses. Honor `prefers-reduced-motion`. | Crisp micro-feedback confirms every click and tells the eye what changed [solid]. |
+| **Density** | Row height 48–52 px in tables; button height 40 px (36 px for compact card actions). | Targets are large enough to hit without precision (Fitts's law) [solid], so the hand never feels clumsy. |
 
 ---
 
@@ -147,49 +152,77 @@ Journey: Sign in → Home → (profile, once) → New job → Requirements → W
 Readers of left-to-right languages scan in an F-shape: the top and left are seen first [likely]. Positions are fixed so the person builds muscle memory and stops *looking* for things.
 
 ```
-+------------------------------------------------------------+
-| Top bar 56px: name (left)                 Account (right)  |
-+--------+---------------------------------------------------+
-| Side   |  Page title (serif)                 [Primary]      |
-| nav    |  one line of context                               |
-| 208px  |  ------------------------------------------------ |
-|        |  Content (max 1120px; form column 680px)           |
-+--------+---------------------------------------------------+
++----------------+---------------------------------------------------+
+| Editorial Rail |  Eyebrow / route context                          |
+| 248px          |  Page title (serif)                   [Primary]   |
+|                |  one line of context                              |
+| [Mark] Knap    |  ------------------------------------------------ |
+|                |                                                   |
+| Overview       |  Content canvas (Paper ground, max 1160px;        |
+|  Home          |  focused form column 680px)                       |
+|  New job       |                                                   |
+|                |                                                   |
+| Your record    |                                                   |
+|  Profile       |                                                   |
+|  Facts         |                                                   |
+|                |                                                   |
+| -------------- |                                                   |
+| Account        |                                                   |
+| Sign out       |                                                   |
++----------------+---------------------------------------------------+
 ```
 
 | Element | Position | Effect |
 | --- | --- | --- |
-| **App name** | Top left, plain text in Ink on Paper | Top-left is where the eye lands first; a quiet wordmark says "calm, not a brand shouting". |
-| **Top bar and side nav** | Ink background, white text | A dark frame makes the pale content area feel like a lit page inside it, drawing focus inward. |
-| **Active nav item** | Left edge brass bar 3 px, Teal-50 fill | The single brass mark per screen (see §3.2); marks "you are here". |
-| **Page title** | Top left of content | Orients before anything else. One per page. |
-| **Primary action** | Top right of the content header, and again at the end of a long form | Right side is the natural "forward" direction; a single filled Ink button there is the only strong contrast on the page, so the next step is unmistakable. |
+| **Editorial Rail** | Full-height left rail (248 px) in Deep Ink (`#162235`) | Frames the entire application like a bookbinding spine, leaving the warm Paper content canvas open and uncluttered. On viewports `< 960 px`, collapses into a clean top bar with a slide-over navigation drawer. |
+| **Brand monogram + wordmark** | Top of the rail: geometric folded-page SVG emblem in Aged Brass & Paper beside the serif "KnapResume" wordmark and quiet subtitle "Fact-grounded resumes" | Gives craft and authorship without shouting. |
+| **Grouped navigation** | Two quiet groups (`Overview` and `Your record`) with muted sentence-case labels; `Account` and `Sign out` anchored at the rail footer | Separates one-time record entry from the repeat job-tailoring loop; keeps account controls reachable without cluttering the header. |
+| **Active nav item** | Left edge brass bar (3 px), elevated translucent teal surface, crisp white text | Unmistakable "you are here" anchor. |
+| **Page header** | Eyebrow kicker (optional), Serif `h1`, one-line subtitle, right-aligned action cluster, hairline bottom rule | Orients the person immediately and cleanly separates context from workspace content. |
+| **Primary action** | Top right of the page header, and again at the end of a long form | Right side is the natural "forward" direction; a single filled Ink button there is the strongest contrast on the page. |
 | **Secondary action** | Immediately left of the primary | Clear order of preference without extra words. |
-| **Destructive action** | Isolated at the bottom of Account, never adjacent to the primary action | Distance prevents accidental clicks and the dread of "will I lose something?" |
-| **Form flow** | Single column, label above field, help below, error below | One path down the page; no sideways eye movement; errors appear where the eye already is. |
+| **Destructive action** | Isolated in a distinct Danger Zone card at the bottom of Account, never adjacent to primary actions | Distance and subtle muted-red border framing prevent accidental clicks. |
+| **Form flow** | Single column by default (`680 px` max), with compact paired fields (`grid-2`) on wide screens; label above field, help/error below | Keeps forms scannable and calm without excessive vertical scrolling. |
 | **Cancel / Save** | Bottom left, Save first | Reading order matches priority. |
-| **Toasts** | Bottom right, 5 s; errors persist until dismissed | Peripheral, so they inform without interrupting; errors persist because a vanishing error creates doubt. |
+| **Toasts** | Bottom right, 5 s auto-dismiss for confirmations; errors persist until dismissed | Peripheral, so they inform without interrupting; persisting errors prevent doubt. |
+
+### Screen-specific composition
+
+- **Sign-in (`/sign-in`)**: Two-column editorial split on desktop. Left panel in Deep Ink with subtle architectural drafting-grid texture, brand emblem, serif statement ("Your record, shaped for each role"), and three quiet guarantees ("Stored facts only", "Deterministic selection", "Every figure verified"). Right panel: focused white card with a segmented Sign-in / Create-account switcher and plain privacy assurance.
+- **Home (`/`)**: Two-column editorial grid at top — Left: **Your record** card with a segmented progress bar (`X of 5 sections started`) and clean interactive checklist rows (status pill + chevron, no raw blue link underlines); Right: **Tailor a resume** studio action card with direct "New job" CTA and three-step loop summary, paired with quiet count tiles (facts, roles/projects, jobs). Below: **Recent jobs** card with structured rows showing title, family/seniority badges, tabular date, and arrow affordance.
+- **Profile (`/profile`)**: Underline tab bar with subtle completion dots on each tab (Header, Education, Groups, Section items, Skills), two-column paired form inputs where appropriate, structured item cards with metadata pills, and domain-specific empty-state icons.
+- **Facts (`/profile/facts`)**: Compact summary strip (total facts, indexed count, roles/projects) plus interactive **role/project filter pills**. Each fact card displays its role badge, a Brass-outlined Indexed badge with check icon, clean canonical text, tool chips, and a subtle tinted footer with icon-labeled actions.
+- **New job (`/jobs/new`)**: Two-column split (65% / 35%). Left: generous paste card with live character counter (`X / 20,000`) and readiness indicator. Right: quiet "What happens next" card naming the four deterministic stages.
+- **Requirements (`/jobs/:id`)**: Header with family and seniority badges, requirement count pill, and primary "Build resume" action. While building, a 6-step visual progress tracker names each stage. Existing resume versions appear as clean cards with version badges and mini coverage meters. The requirements table pairs importance pills with proportional teal weight bars and right-aligned tabular figures.
 
 ### The Workspace (the screen that matters most)
 
 ```
-+----------------------------------+-------------------------+
-| Left 60%: the resume page,       | Right 40% (tabs):       |
-| white, centred, true page ratio, | Bullets | Coverage | Gaps|
-| soft shadow                      | Coverage bar (Teal)     |
-|                                  | Bullet cards            |
-+----------------------------------+-------------------------+
-|     [Regenerate]                          [Download PDF]    |
-+--------------------------------------------------------------+
++----------------------------------------------------------------------+
+| Toolbar: Version N | Coverage pill | ATS pill  [Regenerate] [PDF]    |
++----------------------------------------------------------------------+
+| (Optional) Pending changes banner: X pinned, Y left out     [Reset]  |
++-------------------------------------+--------------------------------+
+| Left 58% — Drafting Mat             | Right 42% — Inspector Panel    |
+| Recessed warm linen frame           | Tabs: Bullets | Coverage | Gaps|
+| +---------------------------------+ |                                |
+| | A4 Preview · Black on white     | | Bullet cards:                  |
+| | [Elevated white A4 resume page] | |  - Pinned: Brass-100 tint      |
+| |                                 | |  - Excluded: muted + struck    |
+| |                                 | |  - Matched req chip (Teal-50)  |
+| |                                 | |  - V1–V4 check pills           |
+| |                                 | |  - Italic original toggle      |
+| +---------------------------------+ |  - Keep / Leave out actions    |
++-------------------------------------+--------------------------------+
 ```
 
-- **The page is brightest and largest.** The person is looking at *their own document*; that is the emotional payoff of the product, so it gets the most pixels and the highest luminance.
-- **Explanation sits on the right, beside the page and never over it.** The person can check a claim without losing sight of the result, which builds trust in the automation.
-- **Coverage is a Teal bar with a number**, titled "Requirements covered", not "Score". It describes the job match and never grades the person.
-- **Each bullet card** shows the rewritten line, an "Original" toggle (the original in italics), the requirement it matches (Teal-50 chip), the check badges, and Pin and Exclude buttons with text labels.
-- **Pinned** bullets get a Brass-100 ground and a brass pin icon (the one brass element here); **excluded** bullets are muted and struck through. Both are reversible with one click, so the person feels in control.
-- **"Changes pending"** is a quiet info banner until Regenerate is pressed, so the person knows nothing is lost and nothing is silently applied.
-- **Download is the single filled Ink button**, bottom right: the finish line.
+- **The Drafting Mat makes the document the hero.** The pure white A4 resume sheet rests inside a recessed warm linen frame (`--paper-recessed`) with a realistic layered shadow (`--shadow-paper`) and a quiet strip noting "A4 preview · Black on white, ATS-safe".
+- **Explanation sits on the right, beside the page and never over it.** The person can inspect any line's provenance without losing sight of the rendered document.
+- **Coverage is a Teal bar with tabular figures**, titled "Requirements covered", never "Score".
+- **Each bullet card** displays the bullet text, its matched requirement chip (Teal-50), compact V1–V4 check pills, an expandable "Why this line" provenance block (with the original wording in italics), and labeled `Keep this fact` / `Leave out` controls.
+- **Pinned** bullets receive a Brass-100 (`#F5ECD8`) ground, a 3 px brass left border, and a brass `Pinned` badge; **excluded** bullets dim and strike through with a `Left out` badge. Both are reversible in one click.
+- **"Changes pending"** appears as a quiet inline banner whenever pins or excludes are active, offering `Reset` alongside `Regenerate`.
+- **Download PDF is the single filled Ink button**, top right of the workspace toolbar: the finish line.
 
 ---
 
@@ -262,6 +295,6 @@ Results go to the project decision log. A rule that fails its test is changed in
 
 ## 12. Change control and implementation
 
-- Colors, fonts, spacing, pages and components change here first, then in `tokens.css`. A page that conflicts with this document is a bug.
-- Stack: Next.js App Router, Tailwind with only the tokens above, Radix UI primitives for Modal, Tabs and Select, Lucide icons.
+- Colors, fonts, spacing, pages and components change here first, then in `apps/web/src/styles/tokens.css` and `apps/web/src/styles.css`. A page that conflicts with this document is a bug.
+- Stack: React 18 + Vite + TypeScript, Tailwind CSS v4 (`@theme` tokens in `apps/web/src/styles/tokens.css`), Radix UI Dialog (`@radix-ui/react-dialog`), Sonner (`sonner`), self-hosted `@fontsource` fonts, Lucide icons. No external CDNs, trackers or third-party font hosts.
 - A component is done when it has every state (default, hover, focus, active, disabled, loading, error), keyboard behavior, an axe pass, and uses tokens only.

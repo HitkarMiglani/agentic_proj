@@ -1,0 +1,56 @@
+@theme {
+  /* Brand & Ink */
+  --color-ink: #1b2a41;
+  --color-ink-700: #2a3d5a;
+  --color-ink-900: #111c2d;
+
+  /* Editorial Rail */
+  --color-rail: #162235;
+  --color-rail-elevated: #1e2e47;
+  --color-rail-line: #263854;
+  --color-rail-muted: #9aa8bd;
+
+  /* Sage Teal */
+  --color-teal: #2f6f6a;
+  --color-teal-800: #245a56;
+  --color-teal-50: #e6f1ef;
+  --color-teal-100: #cfe4e0;
+
+  /* Aged Brass */
+  --color-brass: #a67c37;
+  --color-brass-700: #7a5a22;
+  --color-brass-200: #e3cfa4;
+  --color-brass-100: #f5ecd8;
+
+  /* Warm 4-tier Surface Ladder */
+  --color-paper: #f5f2eb;
+  --color-paper-recessed: #eae5da;
+  --color-card-subtle: #faf8f4;
+  --color-card: #ffffff;
+
+  /* Borders & Text */
+  --color-line-subtle: #eae5dc;
+  --color-line: #ddd7ca;
+  --color-line-strong: #c7bfaf;
+  --color-muted: #5a6270;
+
+  /* Status */
+  --color-ok: #2e6b4a;
+  --color-ok-bg: #e6f1ea;
+  --color-ok-line: #c4dfce;
+  --color-warn: #8a5a12;
+  --color-warn-bg: #fbf0da;
+  --color-warn-line: #ecd4a4;
+  --color-err: #9f2a22;
+  --color-err-bg: #fbe9e7;
+  --color-err-line: #ecc3be;
+
+  /* Typography */
+  --font-serif: "Source Serif 4", Georgia, serif;
+  --font-sans: "Inter Variable", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Elevation */
+  --shadow-paper: 0 1px 2px rgba(27, 42, 65, 0.07), 0 8px 24px rgba(27, 42, 65, 0.09), 0 20px 44px rgba(27, 42, 65, 0.06);
+  --shadow-modal: 0 20px 48px rgba(22, 34, 53, 0.28), 0 4px 12px rgba(22, 34, 53, 0.14);
+}

@@ -1,17 +1,17 @@
+import { ArrowLeft, Compass } from "lucide-react";
 import { Link } from "react-router-dom";
-import { Compass } from "lucide-react";
 import { Empty } from "../components/ui";
 
 export function NotFound({ message }: { message?: string }) {
   return (
-    <div className="centered">
-      <div className="card">
+    <div className="grid min-h-screen place-items-center p-6">
+      <div className="w-full max-w-[440px]">
         <Empty
-          icon={<Compass size={32} strokeWidth={1.5} />}
+          icon={<Compass size={26} strokeWidth={1.5} />}
           text={message ?? "We couldn't find that page."}
           action={
             <Link className="btn btn-secondary" to="/">
-              Back to Home
+              <ArrowLeft size={16} strokeWidth={1.6} /> Back to Home
             </Link>
           }
         />

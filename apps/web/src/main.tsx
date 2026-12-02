@@ -1,8 +1,8 @@
 import { StrictMode, useEffect } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Route, Routes, useNavigate } from "react-router-dom";
+import { Toaster } from "sonner";
 import { Layout } from "./components/Layout";
-import { ToastProvider } from "./components/feedback";
 import { Account } from "./pages/Account";
 import { Facts } from "./pages/Facts";
 import { Home } from "./pages/Home";
@@ -27,22 +27,21 @@ function SessionWatcher() {
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <BrowserRouter>
-      <ToastProvider>
-        <SessionWatcher />
-        <Routes>
-          <Route path="/sign-in" element={<SignIn />} />
-          <Route element={<Layout />}>
-            <Route path="/" element={<Home />} />
-            <Route path="/profile" element={<Profile />} />
-            <Route path="/profile/facts" element={<Facts />} />
-            <Route path="/jobs/new" element={<NewJob />} />
-            <Route path="/jobs/:id" element={<JobDetail />} />
-            <Route path="/resumes/:id" element={<Workspace />} />
-            <Route path="/account" element={<Account />} />
-          </Route>
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </ToastProvider>
+      <Toaster position="bottom-right" richColors closeButton />
+      <SessionWatcher />
+      <Routes>
+        <Route path="/sign-in" element={<SignIn />} />
+        <Route element={<Layout />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/profile" element={<Profile />} />
+          <Route path="/profile/facts" element={<Facts />} />
+          <Route path="/jobs/new" element={<NewJob />} />
+          <Route path="/jobs/:id" element={<JobDetail />} />
+          <Route path="/resumes/:id" element={<Workspace />} />
+          <Route path="/account" element={<Account />} />
+        </Route>
+        <Route path="*" element={<NotFound />} />
+      </Routes>
     </BrowserRouter>
   </StrictMode>,
 );

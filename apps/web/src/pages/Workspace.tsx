@@ -1,17 +1,17 @@
-import { Check, Download, Pin, PinOff, RefreshCw, Ban, TriangleAlert } from "lucide-react";
+import { Ban, Check, ChevronDown, ChevronUp, Download, Pin, PinOff, Plus, RefreshCw, RotateCcw, ShieldCheck, TriangleAlert } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import { toast } from "sonner";
 import { api, saveBlob } from "../api";
-import { useToast } from "../components/feedback";
 import { Banner, PageHead, Skeleton } from "../components/ui";
 import type { Bullet, Resume, Snapshot } from "../types";
 
 type Tab = "bullets" | "coverage" | "gaps";
 const CHECKS: Record<string, string> = {
-  V1: "Numbers match your record",
-  V2: "No new tools or skills",
+  V1: "Numbers match",
+  V2: "No new tools",
   V3: "Same action",
-  V4: "Fits its lines",
+  V4: "Fits lines",
 };
 
 function contactHref(value: string): string | null {
@@ -25,7 +25,7 @@ function ResumePage({ s }: { s: Snapshot }) {
   const h = s.header;
   const contacts = [h.headline, h.location, h.email, h.phone].filter(Boolean);
   return (
-    <article className="page" aria-label="Resume preview, text version">
+    <article className="resume-page" aria-label="Resume preview, text version">
       <h2>{h.name}</h2>
       <p className="contacts">
         {contacts.map((c, i) => {
@@ -43,7 +43,7 @@ function ResumePage({ s }: { s: Snapshot }) {
         <div key={e.institution + e.degree}>
           <div className="head">
             <span>
-              {e.institution}, <span className="plain">{e.degree}</span>
+              {e.institution}, <span className="font-normal">{e.degree}</span>
             </span>
             <span>{e.period}</span>
           </div>
@@ -79,7 +79,7 @@ function ResumePage({ s }: { s: Snapshot }) {
                 <div key={`${g.title}-${g.org}`} className="group">
                   <div className="head">
                     <span>{g.org || g.title}</span>
-                    <span className="period">{g.period}</span>
+                    <span>{g.period}</span>
                   </div>
                   {g.org && <div>{g.title}</div>}
                   <ul>
@@ -121,46 +121,80 @@ function BulletCard({
   onExclude: () => void;
 }) {
   const [open, setOpen] = useState(false);
+  const primaryMatch = b.covers[0]?.requirement ?? b.closest_requirement?.requirement;
+
+  const stateCls = pinned
+    ? "bg-brass-100 border-brass-200 border-l-brass"
+    : excluded
+      ? "bg-card-subtle border-line border-l-transparent opacity-70"
+      : "bg-card border-line border-l-transparent";
+
   return (
-    <div className="bullet-card stack-sm">
-      <p>{b.text}</p>
-      <div className="chips">
+    <article className={`space-y-2.5 rounded-xl border border-l-[3px] p-4 shadow-xs transition ${stateCls}`}>
+      {(pinned || excluded || primaryMatch) && (
+        <div className="flex flex-wrap items-center gap-1.5">
+          {pinned && (
+            <span className="badge badge-indexed">
+              <Pin size={12} strokeWidth={2} /> Pinned
+            </span>
+          )}
+          {excluded && (
+            <span className="badge badge-warn">
+              <Ban size={12} strokeWidth={2} /> Left out
+            </span>
+          )}
+          {primaryMatch && (
+            <span className="badge badge-teal max-w-full truncate" title={primaryMatch}>
+              {primaryMatch.length > 48 ? `${primaryMatch.slice(0, 48)}…` : primaryMatch}
+            </span>
+          )}
+        </div>
+      )}
+
+      <p className={`text-[14.5px] leading-[22px] ${excluded ? "text-muted line-through" : "text-ink"}`}>{b.text}</p>
+
+      <div className="flex flex-wrap gap-1.5">
         {Object.entries(b.validators).map(([k, ok]) => (
-          <span key={k} className={`badge ${ok ? "badge-ok" : "badge-warn"}`} title={CHECKS[k]}>
-            {ok ? <Check size={12} /> : <TriangleAlert size={12} />} {CHECKS[k]}
+          <span key={k} className={`badge ${ok ? "badge-ok" : "badge-warn"}`} title={`${k}: ${CHECKS[k]}`}>
+            {ok ? <Check size={12} strokeWidth={2} /> : <TriangleAlert size={12} strokeWidth={2} />} {CHECKS[k]}
           </span>
         ))}
       </div>
-      <button className="btn btn-ghost" onClick={() => setOpen(!open)} aria-expanded={open}>
-        {open ? "Hide why" : "Why this line"}
-      </button>
+
       {open && (
-        <div className="stack-sm small">
-          <p className="muted">{b.source === "original" ? "Your wording, unchanged." : "Reworded from your record:"}</p>
-          <p className="original">{b.original}</p>
-          <p>
+        <div className={`space-y-2 rounded-lg border border-line-subtle p-3 text-sm ${pinned ? "bg-white/70" : "bg-card-subtle"}`}>
+          <p className="text-xs text-muted">{b.source === "original" ? "Your wording, unchanged:" : "Reworded from your record:"}</p>
+          <p className="border-l-2 border-line-strong pl-3 italic text-muted">{b.original}</p>
+          <p className="text-xs">
             {b.covers.length
               ? `Covers: ${b.covers.map((c) => c.requirement).join("; ")}`
               : `Closest requirement: ${b.closest_requirement?.requirement ?? "none"}`}
           </p>
         </div>
       )}
-      <div className="row">
-        <button className="btn btn-ghost" onClick={onPin} aria-pressed={pinned}>
-          {pinned ? <PinOff size={20} strokeWidth={1.5} /> : <Pin size={20} strokeWidth={1.5} />}
-          {pinned ? "Unpin" : "Keep this fact"}
+
+      <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line-subtle pt-2.5">
+        <button className="btn btn-ghost btn-sm" type="button" onClick={() => setOpen(!open)} aria-expanded={open}>
+          {open ? <ChevronUp size={15} strokeWidth={1.6} /> : <ChevronDown size={15} strokeWidth={1.6} />}
+          {open ? "Hide why" : "Why this line"}
         </button>
-        <button className="btn btn-ghost" onClick={onExclude} aria-pressed={excluded}>
-          <Ban size={20} strokeWidth={1.5} /> {excluded ? "Allow again" : "Leave out"}
-        </button>
+
+        <div className="flex items-center gap-1">
+          <button className="btn btn-ghost btn-sm" type="button" onClick={onPin} aria-pressed={pinned}>
+            {pinned ? <PinOff size={15} strokeWidth={1.6} /> : <Pin size={15} strokeWidth={1.6} />}
+            {pinned ? "Unpin" : "Keep"}
+          </button>
+          <button className="btn btn-ghost btn-sm" type="button" onClick={onExclude} aria-pressed={excluded}>
+            <Ban size={15} strokeWidth={1.6} /> {excluded ? "Allow again" : "Leave out"}
+          </button>
+        </div>
       </div>
-    </div>
+    </article>
   );
 }
 
 export function Workspace() {
   const { id } = useParams();
-  const toast = useToast();
   const [resume, setResume] = useState<Resume>();
   const [error, setError] = useState<string>();
   const [tab, setTab] = useState<Tab>("bullets");
@@ -189,9 +223,9 @@ export function Workspace() {
     setBusy(true);
     try {
       setResume(await api.post<Resume>(`/jobs/${resume.job_id}/resumes`, { pins: [...pins], excludes: [...excludes] }));
-      toast("ok", "A new version is ready.");
+      toast.success("A new version is ready.");
     } catch (e) {
-      toast("err", e instanceof Error ? e.message : "Something went wrong.");
+      toast.error(e instanceof Error ? e.message : "Something went wrong.");
     } finally {
       setBusy(false);
     }
@@ -202,47 +236,109 @@ export function Workspace() {
     try {
       saveBlob(await api.blob(`/resumes/${resume.id}/pdf`), `resume-${resume.id}.pdf`);
     } catch (e) {
-      toast("err", e instanceof Error ? e.message : "Something went wrong.");
+      toast.error(e instanceof Error ? e.message : "Something went wrong.");
     }
   };
 
   if (error) return <Banner tone="err">{error}</Banner>;
   if (!resume) return <Skeleton rows={6} />;
+
   const s = resume.snapshot;
   const total = s.requirements.length;
   const covered = Math.round((resume.coverage / 100) * total);
   const bullets = s.groups.flatMap((g) => g.bullets);
+  const gaps = s.coverage.gaps;
+  const hasPending = pins.size > 0 || excludes.size > 0;
 
   return (
     <>
       <PageHead
+        eyebrow="Workspace"
         title="Your resume"
         sub="Nothing here is invented. Every line comes from your record."
         actions={
           <>
             <button className="btn btn-secondary" onClick={regenerate} disabled={busy}>
-              <RefreshCw size={20} strokeWidth={1.5} /> {busy ? "Rebuilding" : "Regenerate"}
+              <RefreshCw size={17} strokeWidth={1.6} /> {busy ? "Rebuilding" : "Regenerate"}
             </button>
             <button className="btn btn-primary" onClick={download}>
-              <Download size={20} strokeWidth={1.5} /> Download PDF
+              <Download size={17} strokeWidth={1.6} /> Download PDF
             </button>
           </>
         }
       />
+
+      <div className="mb-5 flex flex-wrap items-center justify-between gap-4 rounded-xl border border-line bg-card px-4 py-3 shadow-xs">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="badge badge-indexed tabular-nums">Version {resume.version}</span>
+          <span className="badge badge-teal tabular-nums">
+            Requirements covered: {covered} of {total} ({resume.coverage.toFixed(0)}%)
+          </span>
+          {s.ats_text_recoverable && (
+            <span className="badge badge-ok">
+              <ShieldCheck size={13} strokeWidth={2} /> ATS text verified
+            </span>
+          )}
+        </div>
+        <Link to={`/jobs/${resume.job_id}`} className="btn btn-ghost btn-sm">
+          View job requirements
+        </Link>
+      </div>
+
       {!s.ats_text_recoverable && (
         <Banner tone="warn">Some text may not be readable by applicant tracking systems. Download the PDF and check it.</Banner>
       )}
-      <div className="workspace">
-        <ResumePage s={s} />
-        <section aria-label="Review">
+
+      {hasPending && (
+        <Banner
+          tone="info"
+          action={
+            <button
+              type="button"
+              className="btn btn-ghost btn-sm"
+              onClick={() => {
+                setPins(new Set());
+                setExcludes(new Set());
+              }}
+            >
+              <RotateCcw size={14} strokeWidth={1.6} /> Reset
+            </button>
+          }
+        >
+          Changes pending ({pins.size} pinned, {excludes.size} left out). Press Regenerate to build a new version.
+        </Banner>
+      )}
+
+      <div className="grid grid-cols-1 items-start gap-7 xl:grid-cols-[1.38fr_1fr]">
+        <div className="rounded-2xl border border-line bg-paper-recessed px-5 pb-6 pt-4">
+          <div className="mb-3.5 flex items-center justify-between gap-3 text-[12.5px] text-muted">
+            <span>A4 preview · Black on white, ATS-safe</span>
+            <span className="font-mono tabular-nums">210 × 297 mm</span>
+          </div>
+          <ResumePage s={s} />
+        </div>
+
+        <section className="xl:sticky xl:top-6" aria-label="Review">
           <div role="tablist" className="tabs">
-            {(["bullets", "coverage", "gaps"] as Tab[]).map((t) => (
-              <button key={t} role="tab" aria-selected={tab === t} onClick={() => setTab(t)}>
-                {t[0]!.toUpperCase() + t.slice(1)}
+            {(
+              [
+                ["bullets", "Bullets", bullets.length],
+                ["coverage", "Coverage", undefined],
+                ["gaps", "Gaps", gaps.length],
+              ] as const
+            ).map(([key, label, count]) => (
+              <button key={key} role="tab" aria-selected={tab === key} onClick={() => setTab(key)}>
+                <span>{label}</span>
+                {count !== undefined && (
+                  <span className="rounded-full bg-paper-recessed px-1.5 py-0.5 text-xs tabular-nums text-muted">
+                    {count}
+                  </span>
+                )}
               </button>
             ))}
           </div>
-          <div role="tabpanel">
+
+          <div role="tabpanel" className="space-y-3">
             {tab === "bullets" &&
               bullets.map((b) => (
                 <BulletCard
@@ -254,32 +350,55 @@ export function Workspace() {
                   onExclude={() => toggle(excludes, setExcludes, b.id, pins, setPins)}
                 />
               ))}
+
             {tab === "coverage" && (
-              <div className="card stack-sm">
-                <p>
-                  Requirements covered: {covered} of {total}
-                </p>
-                <div className="coverage-bar" role="img" aria-label={`${resume.coverage.toFixed(0)} percent of requirement weight covered`}>
-                  <i style={{ width: `${Math.min(100, resume.coverage)}%` }} />
+              <div className="card space-y-4">
+                <div className="flex items-baseline justify-between gap-3">
+                  <h3>Requirements covered</h3>
+                  <span className="font-serif text-2xl font-semibold tabular-nums text-ink">{resume.coverage.toFixed(0)}%</span>
                 </div>
-                <p className="muted small">Weighted by how much each requirement counts: {resume.coverage.toFixed(0)}%.</p>
+                <div className="h-2.5 overflow-hidden rounded-full bg-teal-50" role="img" aria-label={`${resume.coverage.toFixed(0)} percent of requirement weight covered`}>
+                  <i className="block h-full rounded-full bg-teal transition-all" style={{ width: `${Math.min(100, resume.coverage)}%` }} />
+                </div>
+                <p className="text-sm tabular-nums text-muted">
+                  {covered} of {total} requirements matched, weighted by how much each requirement counts in the job
+                  description.
+                </p>
+                <div className="grid grid-cols-2 gap-3">
+                  <div className="rounded-xl border border-line bg-card-subtle px-4 py-3">
+                    <div className="font-serif text-2xl font-semibold tabular-nums">{bullets.length}</div>
+                    <div className="text-[13px] text-muted">Bullets selected</div>
+                  </div>
+                  <div className="rounded-xl border border-line bg-card-subtle px-4 py-3">
+                    <div className="font-serif text-2xl font-semibold tabular-nums">{gaps.length}</div>
+                    <div className="text-[13px] text-muted">Not covered yet</div>
+                  </div>
+                </div>
               </div>
             )}
+
             {tab === "gaps" &&
-              (s.coverage.gaps.length === 0 ? (
-                <p className="muted">Every requirement is covered by your record.</p>
+              (gaps.length === 0 ? (
+                <div className="card space-y-2">
+                  <span className="badge badge-ok">
+                    <Check size={12} strokeWidth={2} /> Complete match
+                  </span>
+                  <p>Every requirement from this job description is covered by your record.</p>
+                </div>
               ) : (
-                <div className="stack-sm">
-                  {s.coverage.gaps.map((g) => (
-                    <div key={g.requirement} className="card stack-sm">
+                <div className="space-y-3">
+                  {gaps.map((g) => (
+                    <div key={g.requirement} className="card space-y-2">
                       <span className="badge badge-warn">Not covered yet</span>
-                      <p>This role asks for: {g.requirement}</p>
-                      <p className="muted small">Nothing in your record matches it yet.</p>
+                      <p className="text-[14.5px] leading-[22px]">This role asks for: {g.requirement}</p>
+                      <p className="text-sm text-muted">Nothing in your record mentions it yet.</p>
                     </div>
                   ))}
-                  <Link className="btn btn-secondary" to="/profile/facts">
-                    Add a fact if you have done this
-                  </Link>
+                  <div className="pt-1.5">
+                    <Link className="btn btn-secondary" to="/profile/facts">
+                      <Plus size={16} strokeWidth={1.6} /> Add a fact if you have done this
+                    </Link>
+                  </div>
                 </div>
               ))}
           </div>

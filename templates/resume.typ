@@ -1,9 +1,10 @@
 #let data = json("snapshot.json")
 
-#let margin-x = 1.2cm
+#let margin-x = 0.7cm
+#let margin-y = 0.7cm
 #let entry-pad = 0.15cm
 #let bullet-indent = 1em
-#set page(paper: "a4", margin: (x: margin-x, y: 1.2cm))
+#set page(paper: "a4", margin: (x: margin-x, y: margin-y))
 #set text(font: ("Charis SIL", "Charter", "Georgia", "Liberation Serif"), size: 11pt, lang: "en", hyphenate: false)
 #set par(leading: 0.65em, spacing: 0.65em, justify: true)
 #set list(marker: text(size: 0.7em)[•], indent: 0pt, body-indent: 0.5em, spacing: 0.65em)
