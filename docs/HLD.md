@@ -113,7 +113,7 @@ flowchart LR
 
 ### Key Design Patterns
 - **Hexagonal Architecture (Ports & Adapters):** `create_app(...)` injects `EmbeddingProvider`, `LLMClient`, and `PdfRenderer` into `Services`, allowing unit/integration tests to substitute deterministic fakes (`tests/fakes.py`) without Postgres/LLM/Typst overhead.
-- **Rate-Limited & Root-Scoped Config:** `apps/api/settings.py` resolves `.env` from the repository root, and `OpenAIGateway` enforces bounded concurrency (`asyncio.Semaphore`) plus optional inter-call pacing (`KNAP_LLM_MIN_INTERVAL_S`) for rate-limited LLM endpoints (e.g., `12.5s` for 5 RPM).
+- **Rate-Limited & Root-Scoped Config:** `apps/api/settings.py` resolves `.env` from the repository root, and `OpenAIGateway` enforces bounded concurrency (`asyncio.Semaphore`) plus optional inter-call pacing (`KNAP_LLM_MIN_INTERVAL_S`) for rate-limited LLM endpoints (e.g., `12.5s` for 5 RPM). Bullet rewrites are batched into a single call (`rewrite_bullets`), so a resume costs two LLM requests regardless of bullet count; a failed or wrong-length reply falls back to stored text.
 - **Deterministic Ordering:** Facts are canonically sorted by `(group_id, id)` before building scoring matrices and ILP constraints so outputs are reproducible across runs.
 - **Immutable Snapshots:** Each `Resume` row persists `snapshot` (JSON), `params` (JSON), `coverage`, `version`, and `pdf` (`bytea`), ensuring historical resumes never drift if `config/params.yaml` or `taxonomy/*.yaml` changes.
 - **Content-Free Telemetry:** `generation.py` emits one `structlog` event per phase (`load`, `score`, `skills_topk`, `ilp`, `rewrite`, `fit`) containing only phase name, duration (`ms`), and counts—never PII, JD text, or fact text.

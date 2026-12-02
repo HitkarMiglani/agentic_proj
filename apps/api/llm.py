@@ -26,10 +26,11 @@ JD_SYSTEM = (
     "and list the named technologies it requires in `skills`."
 )
 REWRITE_SYSTEM = (
-    "Rephrase one resume bullet. Keep every number, unit and tool exactly as given, add no new "
-    "facts, tools or numbers, begin with an action verb no stronger than the original, use plain "
-    "ASCII, and stay within the character limit. Prefer the preferred terms only when they are "
-    "already true of the original."
+    "Rephrase each numbered resume bullet independently. Keep every number, unit and tool "
+    "exactly as given, add no new facts, tools or numbers, begin with an action verb no "
+    "stronger than the original, use plain ASCII, and stay within that bullet's character "
+    "limit. Prefer the preferred terms only when they are already true of the original. "
+    "Return one entry per bullet, in the same order."
 )
 
 
@@ -51,6 +52,10 @@ class RewriteCandidates(BaseModel):
     candidates: list[str]
 
 
+class RewriteBatch(BaseModel):
+    items: list[RewriteCandidates]
+
+
 @dataclass(frozen=True)
 class RewriteRequest:
     fact_text: str
@@ -63,7 +68,7 @@ class RewriteRequest:
 class LLMClient(Protocol):
     async def parse_jd(self, text: str) -> ParsedJD: ...
 
-    async def rewrite_bullet(self, request: RewriteRequest) -> list[str]: ...
+    async def rewrite_bullets(self, requests: Sequence[RewriteRequest]) -> list[list[str]]: ...
 
 
 def redact(text: str) -> str:
@@ -140,12 +145,20 @@ class OpenAIGateway:
             ),
         )
 
-    async def rewrite_bullet(self, request: RewriteRequest) -> list[str]:
-        user = (
-            f"Original: {redact(request.fact_text)}\n"
-            f"Preferred terms: {', '.join(request.preferred_terms) or 'none'}\n"
-            f"Character limit: {request.max_chars}\nReturn exactly {request.count} candidates."
+    async def rewrite_bullets(self, requests: Sequence[RewriteRequest]) -> list[list[str]]:
+        """One call for every bullet; a malformed reply length yields no candidates (fallback text)."""
+        if not requests:
+            return []
+        blocks = [
+            f"{n}. Original: {redact(r.fact_text)}\n"
+            f"   Preferred terms: {', '.join(r.preferred_terms) or 'none'}\n"
+            f"   Character limit: {r.max_chars}; return exactly {r.count} candidates."
+            for n, r in enumerate(requests, 1)
+        ]
+        result = await self._complete(
+            RewriteBatch, REWRITE_SYSTEM, "\n".join(blocks), requests[0].temperature
         )
-        result = await self._complete(RewriteCandidates, REWRITE_SYSTEM, user, request.temperature)
-        assert isinstance(result, RewriteCandidates)
-        return result.candidates
+        assert isinstance(result, RewriteBatch)
+        if len(result.items) != len(requests):
+            return [[] for _ in requests]
+        return [item.candidates for item in result.items]

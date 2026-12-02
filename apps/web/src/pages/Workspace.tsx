@@ -19,7 +19,16 @@ function ResumePage({ s }: { s: Snapshot }) {
   return (
     <article className="page" aria-label="Resume preview, text version">
       <h2>{h.name}</h2>
-      <p>{[h.headline, h.location, h.email, h.phone].filter(Boolean).join(" · ")}</p>
+      <p>{[h.headline, h.location, h.email, h.phone].filter(Boolean).join(" | ")}</p>
+      {s.education.length > 0 && <h4>Education</h4>}
+      {s.education.map((e) => (
+        <div key={e.institution + e.degree} className="head">
+          <span>
+            {e.institution} - {e.degree}
+          </span>
+          <span>{e.period}</span>
+        </div>
+      ))}
       {s.skills.length > 0 && (
         <>
           <h4>Skills</h4>
@@ -30,29 +39,41 @@ function ResumePage({ s }: { s: Snapshot }) {
           ))}
         </>
       )}
-      {s.groups.map((g) => (
-        <div key={`${g.kind}-${g.title}-${g.org}`}>
-          <h4>{g.kind === "role" ? "Experience" : "Project"}</h4>
-          <div className="head">
-            <span>{[g.title, g.org].filter(Boolean).join(", ")}</span>
-            <span>{g.period}</span>
-          </div>
-          <ul>
-            {g.bullets.map((b) => (
-              <li key={b.id}>{b.text}</li>
-            ))}
-          </ul>
-        </div>
-      ))}
-      {s.education.length > 0 && <h4>Education</h4>}
-      {s.education.map((e) => (
-        <div key={e.institution + e.degree} className="head">
-          <span>
-            {e.degree}, {e.institution}
-          </span>
-          <span>{e.period}</span>
-        </div>
-      ))}
+      {(
+        [
+          ["role", "Experience"],
+          ["project", "Projects"],
+        ] as const
+      ).map(([kind, title]) => {
+        const groups = s.groups.filter((g) => g.kind === kind);
+        return (
+          groups.length > 0 && (
+            <div key={kind}>
+              <h4>{title}</h4>
+              {groups.map((g) => (
+                <div key={`${g.title}-${g.org}`} className="group">
+                  <div className="head">
+                    <span>
+                      {g.title}
+                      {g.org && (
+                        <>
+                          , <em>{g.org}</em>
+                        </>
+                      )}
+                    </span>
+                    <span className="period">{g.period}</span>
+                  </div>
+                  <ul>
+                    {g.bullets.map((b) => (
+                      <li key={b.id}>{b.text}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          )
+        );
+      })}
       {s.sections.map((sec) => (
         <div key={sec.title}>
           <h4>{sec.title}</h4>

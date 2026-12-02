@@ -58,7 +58,7 @@ Source: `KnapResume_v3_Embedding_ILP_Build_Plan.docx` (formulas, parameters) and
 | Stage | Work | Done when |
 | --- | --- | --- |
 | 4.1 Validators | V1 numbers, V2 tools, V3 verb strength, V4 length / ATS characters | Each validator rejects a seeded violation and accepts its fact's canonical text |
-| 4.2 Rewrite | F-17 to F-19: 3 candidates per bullet, bounded `Semaphore`, fallback to canonical text | LLM stopped means every bullet falls back and the run still succeeds |
+| 4.2 Rewrite | F-17 to F-19: 3 candidates per bullet, all bullets in one batched LLM call (rate-limit friendly), fallback to canonical text | LLM stopped or a wrong-length reply means every bullet falls back and the run still succeeds |
 | 4.3 Explanations | Per bullet: covered requirements and winning signal (tag, keyword, meaning) | Every selected bullet carries both |
 
 **Gate 4:** 0 invented numbers or tools across a manual audit of generated bullets.

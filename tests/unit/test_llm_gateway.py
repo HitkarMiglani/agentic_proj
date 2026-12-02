@@ -114,12 +114,28 @@ async def test_malformed_output_is_a_clean_error(stub_url: str) -> None:
         await gateway(stub_url).parse_jd("A job posting text")
 
 
-async def test_rewrite_returns_candidates(stub_url: str) -> None:
-    Stub.reply = {"candidates": ["Built an API.", "Developed an API."]}
-    out = await gateway(stub_url).rewrite_bullet(
-        RewriteRequest("built an API.", 200, ["Python"], 2, 0.2)
+async def test_rewrite_returns_candidates_per_bullet(stub_url: str) -> None:
+    Stub.reply = {
+        "items": [
+            {"candidates": ["Built an API.", "Developed an API."]},
+            {"candidates": ["Tuned queries."]},
+        ]
+    }
+    out = await gateway(stub_url).rewrite_bullets(
+        [
+            RewriteRequest("built an API.", 200, ["Python"], 2, 0.2),
+            RewriteRequest("tuned queries.", 200, [], 1, 0.2),
+        ]
     )
-    assert out == ["Built an API.", "Developed an API."]
+    assert out == [["Built an API.", "Developed an API."], ["Tuned queries."]]
+
+
+async def test_rewrite_with_wrong_item_count_falls_back_to_no_candidates(stub_url: str) -> None:
+    Stub.reply = {"items": [{"candidates": ["Built an API."]}]}
+    out = await gateway(stub_url).rewrite_bullets(
+        [RewriteRequest("a", 200, [], 1, 0.2), RewriteRequest("b", 200, [], 1, 0.2)]
+    )
+    assert out == [[], []]
 
 
 def test_redact_masks_email_and_phone() -> None:
@@ -148,14 +164,16 @@ async def test_live_llm_provider_parse_and_rewrite() -> None:
     )
     print(f"\nParsed JD: {jd}")
     assert jd.requirements
-    rewrites = await gw.rewrite_bullet(
-        RewriteRequest(
-            fact_text="built a REST API for orders using Python and PostgreSQL, cutting latency by 40%",
-            max_chars=180,
-            preferred_terms=["Python", "PostgreSQL"],
-            count=2,
-            temperature=0.2,
-        )
+    rewrites = await gw.rewrite_bullets(
+        [
+            RewriteRequest(
+                fact_text="built a REST API for orders using Python and PostgreSQL, cutting latency by 40%",
+                max_chars=180,
+                preferred_terms=["Python", "PostgreSQL"],
+                count=2,
+                temperature=0.2,
+            )
+        ]
     )
     print(f"Rewrites: {rewrites}")
-    assert rewrites
+    assert rewrites and rewrites[0]

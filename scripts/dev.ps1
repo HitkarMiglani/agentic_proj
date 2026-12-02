@@ -46,13 +46,18 @@ if (-not (Test-Path "apps/web/node_modules")) {
 $procs = @()
 try {
     Step "Starting API on http://localhost:$ApiPort"
-    $procs += Start-Process -PassThru -NoNewWindow -FilePath "uv" `
-        -ArgumentList "run", "uvicorn", "apps.api.main:create_app", "--factory", "--reload", "--port", $ApiPort
+    # Launch the real executables (not uv/npm.cmd wrappers) so Ctrl+C never hits cmd's "Terminate batch job?" prompt.
+    # Reload only watches source dirs, so writing scripts/ or PDFs does not restart the API mid-request.
+    $reloadArgs = foreach ($d in "apps/api", "engine", "config", "taxonomy", "templates") { "--reload-dir"; $d }
+    $procs += Start-Process -PassThru -NoNewWindow -FilePath ".venv\Scripts\python.exe" `
+        -ArgumentList (@("-m", "uvicorn", "apps.api.main:create_app", "--factory", "--reload") + $reloadArgs + @("--port", $ApiPort))
     Step "Starting web on http://localhost:5173"
-    $procs += Start-Process -PassThru -NoNewWindow -FilePath "npm.cmd" `
-        -ArgumentList "--prefix", "apps/web", "run", "dev"
+    $procs += Start-Process -PassThru -NoNewWindow -FilePath "node" -WorkingDirectory "apps/web" `
+        -ArgumentList "node_modules/vite/bin/vite.js"
     Write-Host "Press Ctrl+C to stop both." -ForegroundColor Green
-    while (-not ($procs | Where-Object { $_.HasExited })) { Start-Sleep -Seconds 1 }
+    # Wait on handles so a Ctrl+C is handled by the finally block below.
+    $procs | ForEach-Object { $null = $_.Handle }
+    while (-not ($procs | Where-Object { $_.HasExited })) { Start-Sleep -Milliseconds 500 }
     Write-Host "A process exited; shutting down." -ForegroundColor Yellow
 }
 finally {

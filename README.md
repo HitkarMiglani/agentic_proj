@@ -40,7 +40,9 @@ uv run alembic upgrade head
 uv run uvicorn apps.api.main:create_app --factory
 ```
 
-Or run everything in one step (Windows): `powershell -File scripts\dev.ps1` starts Postgres, applies migrations, then runs the API (`:8000`) and web app (`:5173`). Use `-NoDocker` if you have your own database, or `-MigrateOnly` to only apply migrations.
+Or run everything in one step (Windows): `powershell -File scripts\dev.ps1` starts Postgres, applies migrations, then runs the API (`:8000`) and web app (`:5173`). Use `-NoDocker` if you have your own database, or `-MigrateOnly` to only apply migrations. The script launches Python and Node directly (no `npm.cmd`/`uv` wrappers), so Ctrl+C stops both without a "Terminate batch job?" prompt. API auto-reload watches only `apps/api`, `engine`, `config`, `taxonomy` and `templates`.
+
+Demo data: with the API running, `uv run python scripts/seed_demo.py [base_url]` signs up a new synthetic user (8 groups, 33 facts, education, certificates, publications), submits an AI Developer job description, generates a resume and saves `demo_resume.pdf`. It makes 2 LLM calls (JD parse, then one batched rewrite), so allow about 30 s on a 5 RPM limit.
 
 ### API flow
 
@@ -71,6 +73,7 @@ Read first: [.github/copilot-instructions.md](.github/copilot-instructions.md) (
 | `alembic/` | Raw-SQL migrations: `0001` (schema, HNSW indexes, row-level security), `0002` (login email and password hash on `candidates`). |
 | `apps/web/` | Vite + React + TypeScript UI for the nine screens in `docs/DESIGN.md`. No scoring or selection logic. Dev: `npm --prefix apps/web run dev` (proxies `/api` to `:8000`). |
 | `scripts/dev.ps1` | One-step dev start: database, migrations, API and web. |
+| `scripts/seed_demo.py` | Signs up a synthetic user on a running API, loads a demo profile, generates a resume PDF. |
 | `tests/unit`, `tests/integration` | Hand-computed formula tests, property tests, real-Postgres API tests. |
 
 ### Key patterns (do not break)

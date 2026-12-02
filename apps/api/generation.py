@@ -1,6 +1,6 @@
 import asyncio
 import time
-from collections.abc import Iterator
+from collections.abc import Iterator, Sequence
 from contextlib import contextmanager
 from dataclasses import dataclass
 from typing import Any
@@ -22,6 +22,7 @@ from engine.errors import InvalidFact, LLMUnavailable, NotFound
 from engine.jd import resolve_requirement_skills
 from engine.layout import RenderResult, fit_to_page
 from engine.models import Fact, ParsedJD
+from engine.params import Params
 from engine.pipeline import Scores, build_solver, score_facts
 from engine.selection import (
     coverage_report,
@@ -65,34 +66,36 @@ class RewriteOutcome:
     first_try_valid: bool
 
 
-async def _rewrite_one(
-    ctx: Ctx,
-    profile: Profile,
-    jd: ParsedJD,
-    scores: Scores,
-    j: int,
-    lines: int,
-) -> RewriteOutcome:
-    services = ctx.services
-    params = services.params
-    fact: Fact = profile.facts[j]
-    fallback = _capitalize(fact.text)
+def _rewrite_request(
+    profile: Profile, jd: ParsedJD, scores: Scores, params: Params, j: int, lines: int
+) -> RewriteRequest:
     preferred = tuple(
         dict.fromkeys(
             s for k, r in enumerate(jd.requirements) if scores.covers[j, k] for s in r.skills
         )
     )
-    request = RewriteRequest(
-        fact.text,
+    return RewriteRequest(
+        profile.facts[j].text,
         lines * params.chars_per_line,
         preferred,
         params.rewrite_candidates,
         params.rewrite_temperature,
     )
-    try:
-        candidates = [c.strip() for c in await services.llm.rewrite_bullet(request)]
-    except LLMUnavailable:
-        candidates = []
+
+
+def _choose_rewrite(
+    ctx: Ctx,
+    profile: Profile,
+    j: int,
+    lines: int,
+    request: RewriteRequest,
+    raw_candidates: Sequence[str],
+) -> RewriteOutcome:
+    services = ctx.services
+    params = services.params
+    fact: Fact = profile.facts[j]
+    fallback = _capitalize(fact.text)
+    candidates = [c.strip() for c in raw_candidates][: params.rewrite_candidates]
     tagged = {profile.slug_of_id[i] for i in fact.skill_ids}
     passing = [
         not failed_validators(
@@ -104,9 +107,9 @@ async def _rewrite_one(
             taxonomy=services.taxonomy,
             params=params,
         )
-        for c in candidates[: params.rewrite_candidates]
+        for c in candidates
     ]
-    text = choose_bullet(candidates[: params.rewrite_candidates], passing, preferred, fallback)
+    text = choose_bullet(candidates, passing, request.preferred_terms, fallback)
     return RewriteOutcome(text, "original" if text == fallback else "rewritten", any(passing))
 
 
@@ -242,18 +245,19 @@ async def generate_resume(ctx: Ctx, job_id: int, pins: set[int], excludes: set[i
         first_selection = await run_in_threadpool(solve, costs, budget)
 
     with phase("rewrite", bullets=len(first_selection)):
-        outcomes = dict(
-            zip(
-                first_selection,
-                await asyncio.gather(
-                    *(
-                        _rewrite_one(ctx, profile, jd, scores, j, int(costs[j]))
-                        for j in first_selection
-                    )
-                ),
-                strict=True,
+        requests = [
+            _rewrite_request(profile, jd, scores, params, j, int(costs[j])) for j in first_selection
+        ]
+        try:
+            candidate_lists = await services.llm.rewrite_bullets(requests)
+        except LLMUnavailable:
+            candidate_lists = [[] for _ in requests]
+        outcomes = {
+            j: _choose_rewrite(ctx, profile, j, int(costs[j]), request, candidates)
+            for j, request, candidates in zip(
+                first_selection, requests, candidate_lists, strict=True
             )
-        )
+        }
 
     def bullets_for(selection: tuple[int, ...]) -> dict[int, dict[str, Any]]:
         records = {}

@@ -505,7 +505,12 @@ th.num {
 .page .head {
   display: flex;
   justify-content: space-between;
+}
+.page .head > span:first-child {
   font-weight: 600;
+}
+.page .group {
+  margin-top: 6px;
 }
 .bullet-card {
   background: #fff;

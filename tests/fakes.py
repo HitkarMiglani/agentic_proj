@@ -1,3 +1,5 @@
+from collections.abc import Sequence
+
 from apps.api.llm import RewriteRequest
 from engine.errors import LLMUnavailable
 from engine.models import ParsedJD
@@ -16,7 +18,7 @@ class FakeLLM:
             raise LLMUnavailable("The language model is unavailable")
         return self.jd
 
-    async def rewrite_bullet(self, request: RewriteRequest) -> list[str]:
+    async def rewrite_bullets(self, requests: Sequence[RewriteRequest]) -> list[list[str]]:
         if self.down:
             raise LLMUnavailable("The language model is unavailable")
-        return self.rewrites.get(request.fact_text, [])
+        return [self.rewrites.get(r.fact_text, []) for r in requests]
