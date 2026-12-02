@@ -14,24 +14,49 @@ const CHECKS: Record<string, string> = {
   V4: "Fits its lines",
 };
 
+function contactHref(value: string): string | null {
+  if (/^https?:\/\//.test(value)) return value;
+  if (value.includes("@")) return `mailto:${value}`;
+  if (/^[+(0]/.test(value)) return `tel:${value.replace(/\s/g, "")}`;
+  return null;
+}
+
 function ResumePage({ s }: { s: Snapshot }) {
   const h = s.header;
+  const contacts = [h.headline, h.location, h.email, h.phone].filter(Boolean);
   return (
     <article className="page" aria-label="Resume preview, text version">
       <h2>{h.name}</h2>
-      <p>{[h.headline, h.location, h.email, h.phone].filter(Boolean).join(" | ")}</p>
+      <p className="contacts">
+        {contacts.map((c, i) => {
+          const href = contactHref(c);
+          return (
+            <span key={c}>
+              {i > 0 && " | "}
+              {href ? <a href={href}>{c.replace(/^https?:\/\/(www\.)?/, "")}</a> : c}
+            </span>
+          );
+        })}
+      </p>
       {s.education.length > 0 && <h4>Education</h4>}
       {s.education.map((e) => (
-        <div key={e.institution + e.degree} className="head">
-          <span>
-            {e.institution} - {e.degree}
-          </span>
-          <span>{e.period}</span>
+        <div key={e.institution + e.degree}>
+          <div className="head">
+            <span>
+              {e.institution}, <span className="plain">{e.degree}</span>
+            </span>
+            <span>{e.period}</span>
+          </div>
+          {e.details && (
+            <ul>
+              <li>{e.details}</li>
+            </ul>
+          )}
         </div>
       ))}
       {s.skills.length > 0 && (
         <>
-          <h4>Skills</h4>
+          <h4>Skill-Set</h4>
           {s.skills.map((l) => (
             <p key={l.group}>
               <strong>{l.group}:</strong> {l.names.join(", ")}
@@ -53,16 +78,10 @@ function ResumePage({ s }: { s: Snapshot }) {
               {groups.map((g) => (
                 <div key={`${g.title}-${g.org}`} className="group">
                   <div className="head">
-                    <span>
-                      {g.title}
-                      {g.org && (
-                        <>
-                          , <em>{g.org}</em>
-                        </>
-                      )}
-                    </span>
+                    <span>{g.org || g.title}</span>
                     <span className="period">{g.period}</span>
                   </div>
+                  {g.org && <div>{g.title}</div>}
                   <ul>
                     {g.bullets.map((b) => (
                       <li key={b.id}>{b.text}</li>
