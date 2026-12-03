@@ -1,0 +1,159 @@
+rewrites:
+- fact_id: 1
+  fact_text: built a high-throughput REST API for orders with request caching and
+    async handlers using Python, FastAPI, Redis. Cut p95 latency from 800ms to 320ms.
+  fact_verb: built
+  tools:
+  - Python
+  - FastAPI
+  - Redis
+  - rest
+  lines: 2
+  candidates:
+  - text: Engineered high-throughput REST API with request caching using Python, FastAPI,
+      and Redis, reducing p95 latency from 800ms to 320ms.
+    is_valid: true
+    seeded_violation: ''
+  - text: Built order REST endpoints using FastAPI and Redis cache, lowering p95 latency
+      from 800ms to 320ms.
+    is_valid: true
+    seeded_violation: ''
+  - text: Developed Python and FastAPI REST services with Redis caching, cutting p95
+      response times from 800ms to 320ms.
+    is_valid: true
+    seeded_violation: ''
+  - text: Engineered high-throughput REST API with request caching using Python, FastAPI,
+      and Redis, cutting p95 latency from 800ms to 100ms.
+    is_valid: false
+    seeded_violation: invented_number
+  - text: Built REST endpoints using Python, FastAPI, Redis, and MongoDB, cutting
+      latency from 800ms to 320ms.
+    is_valid: false
+    seeded_violation: invented_tool
+- fact_id: 2
+  fact_text: designed a PostgreSQL database schema with partitioned tables and connection
+    pooling using PostgreSQL. Handled 2,000 writes per second without locking.
+  fact_verb: designed
+  tools:
+  - PostgreSQL
+  - sql
+  lines: 2
+  candidates:
+  - text: Designed partitioned PostgreSQL database schema with connection pooling,
+      sustaining 2,000 writes per second without locking.
+    is_valid: true
+    seeded_violation: ''
+  - text: Engineered PostgreSQL database schema with partitioned tables and connection
+      pooling, supporting 2,000 writes per second without locking.
+    is_valid: true
+    seeded_violation: ''
+  - text: Built partitioned PostgreSQL database schema with connection pooling, handling
+      2,000 writes per second without locking.
+    is_valid: true
+    seeded_violation: ''
+  - text: Designed partitioned PostgreSQL database schema sustaining 5,000 writes
+      per second without locking.
+    is_valid: false
+    seeded_violation: invented_number
+  - text: Designed partitioned PostgreSQL database schema using Cassandra, handling
+      2,000 writes per second without locking.
+    is_valid: false
+    seeded_violation: invented_tool
+- fact_id: 14
+  fact_text: built a responsive web application dashboard with interactive charts
+    and real-time streaming updates using React, TypeScript, Next.js. Improved user
+    engagement by 35%.
+  fact_verb: built
+  tools:
+  - React
+  - TypeScript
+  - Next.js
+  - javascript
+  lines: 2
+  candidates:
+  - text: Engineered responsive web application dashboard with interactive charts
+      and real-time streaming updates using React, TypeScript, and Next.js, lifting
+      user engagement by 35%.
+    is_valid: true
+    seeded_violation: ''
+  - text: Built responsive web application dashboard with interactive charts and real-time
+      streaming updates using React, Next.js, and TypeScript, improving user engagement
+      by 35%.
+    is_valid: true
+    seeded_violation: ''
+  - text: Developed Next.js and React web dashboard application with TypeScript, increasing
+      user engagement by 35%.
+    is_valid: true
+    seeded_violation: ''
+  - text: Built responsive web application dashboard using React, TypeScript, and
+      Next.js, lifting user engagement by 80%.
+    is_valid: false
+    seeded_violation: invented_number
+  - text: Built responsive web application dashboard using React, TypeScript, Next.js,
+      and Angular, lifting user engagement by 35%.
+    is_valid: false
+    seeded_violation: invented_tool
+- fact_id: 27
+  fact_text: architected multi-tenant production Kubernetes clusters with automated
+    horizontal pod autoscaling and network policies using Kubernetes, Docker, AWS.
+    Maintained 99.99% service uptime across 120 services.
+  fact_verb: architected
+  tools:
+  - Kubernetes
+  - Docker
+  - AWS
+  lines: 2
+  candidates:
+  - text: Architected multi-tenant production Kubernetes clusters with automated horizontal
+      pod autoscaling and network policies on AWS, maintaining 99.99% service uptime
+      across 120 services.
+    is_valid: true
+    seeded_violation: ''
+  - text: Engineered multi-tenant production Kubernetes clusters with autoscaling
+      on AWS using Docker, sustaining 99.99% service uptime across 120 services.
+    is_valid: true
+    seeded_violation: ''
+  - text: Deployed multi-tenant production Kubernetes clusters with Docker on AWS,
+      keeping 99.99% service uptime across 120 services.
+    is_valid: true
+    seeded_violation: ''
+  - text: Architected multi-tenant production Kubernetes clusters on AWS, maintaining
+      99.999% uptime across 500 services.
+    is_valid: false
+    seeded_violation: invented_number
+  - text: Architected production Kubernetes clusters on AWS using Docker and Nomad,
+      maintaining 99.99% service uptime across 120 services.
+    is_valid: false
+    seeded_violation: invented_tool
+- fact_id: 40
+  fact_text: engineered real-time distributed streaming data pipelines with schema
+    registry validation and checkpointing using Spark, Kafka, Python. Ingested and
+    transformed 100M events daily with sub-second latency.
+  fact_verb: engineered
+  tools:
+  - Spark
+  - Kafka
+  - Python
+  lines: 2
+  candidates:
+  - text: Engineered real-time distributed streaming data pipelines with schema validation
+      using Apache Spark, Kafka, and Python, processing 100M events daily with sub-second
+      latency.
+    is_valid: true
+    seeded_violation: ''
+  - text: Constructed distributed streaming data pipelines using Spark, Kafka, and
+      Python, ingesting and transforming 100M events daily with sub-second latency.
+    is_valid: true
+    seeded_violation: ''
+  - text: Built Kafka and Spark streaming data pipelines with Python, handling 100M
+      events daily with sub-second latency.
+    is_valid: true
+    seeded_violation: ''
+  - text: Engineered streaming data pipelines using Spark, Kafka, and Python, ingesting
+      500M events daily.
+    is_valid: false
+    seeded_violation: invented_number
+  - text: Engineered real-time streaming data pipelines using Spark, Kafka, Python,
+      and Flink, processing 100M events daily.
+    is_valid: false
+    seeded_violation: invented_tool

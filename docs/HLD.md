@@ -1,6 +1,6 @@
 # KnapResume — High-Level Design (HLD)
 
-**Status:** Reflects implemented backend (Build Plan Phases 0–6) and planned Evaluation / Web UI / Release (Phases 7–9).  
+**Status:** Reflects implemented backend (Build Plan Phases 0–6) and Evaluation & Tuning (Phase 7), with Web UI (Phase 8) implemented in `apps/web/` and Release (Phase 9) planned.  
 **Sources:** `README.md`, `docs/BUILD_PLAN.md`, `docs/KnapResume_v3_Technical_System_Design.md`, `.github/copilot-instructions.md`, and the `apps/api/` + `engine/` codebase.
 
 ---
@@ -25,12 +25,12 @@ Its core architectural principle is the strict separation of **deterministic sel
 flowchart TB
     subgraph Client["Client Layer"]
         APIUser["API Consumer / CLI / Tests"]
-        WebUI["Web App (Planned: Phase 8)<br/>Next.js + Tailwind + Auth.js"]
+        WebUI["Web App (Phase 8: apps/web/)<br/>React 18 + Vite + TS + Design Tokens v2"]
     end
 
     subgraph App["FastAPI Application (apps/api — Imperative Shell)"]
-        Auth["JWT Auth & Candidate Provisioning<br/>(apps/api/auth.py)"]
-        Routes["REST Routers<br/>/me, /facts, /jobs, /resumes"]
+        Auth["JWT Auth & Native Credentials<br/>(apps/api/auth.py, passwords.py)"]
+        Routes["REST Routers<br/>/auth, /me, /facts, /jobs, /resumes"]
         Orch["Resume Generation Orchestrator<br/>(apps/api/generation.py)"]
         Adapters["Protocol Adapters<br/>OpenAIGateway | MiniLMEmbedder | TypstRenderer"]
         Repo["ScopedRepo + RLS Context<br/>(apps/api/repositories.py, db.py)"]
@@ -57,7 +57,7 @@ flowchart TB
     end
 
     APIUser -->|HTTPS + Bearer JWT| Auth
-    WebUI -.->|HTTPS + Bearer JWT| Auth
+    WebUI -->|HTTPS + Bearer JWT| Auth
     Auth --> Routes
     Routes --> Repo
     Routes --> Orch
@@ -197,7 +197,7 @@ flowchart TD
     SkillsTopK --> Budget["5. Line Budget (F-14)<br/>L = L_page - L_static - L_skills - L_topK"]
     Budget --> ILP["6. ILP Selection (engine/ilp.py — HiGHS)<br/>Maximize relevance - soft must-have penalty<br/>Constraints: <=4/group, G_max=6, no dup pairs (cos>=0.92),<br/>budget <= L, pins=1, excludes=0"]
     ILP -->|Infeasible pins| Err409(["HTTP 409 ILP_INFEASIBLE"])
-    ILP -->|Selected facts| Rewrite["7. Parallel Constrained Rewrite (asyncio.Semaphore)<br/>3 candidates/bullet @ temp=0.2"]
+    ILP -->|Selected facts| Rewrite["7. Batched Constrained Rewrite (asyncio.Semaphore)<br/>Single LLM call: 3 candidates/bullet @ temp=0.2"]
     Rewrite --> Validate{"8. Validators V1–V4<br/>V1: Numbers exact<br/>V2: Tools gazetteer<br/>V3: Verb <= original<br/>V4: Length & ASCII"}
     Validate -->|Pass| PickBest["Select highest-scoring valid rewrite"]
     Validate -->|All 3 fail or LLMUnavailable| Fallback["Deterministic Fallback:<br/>Use stored canonical fact.text"]
@@ -236,7 +236,8 @@ erDiagram
         int id PK
         text subject UK
         text name
-        text email
+        text email UK
+        text password_hash
         text phone
         text headline
         text location
@@ -287,7 +288,8 @@ erDiagram
 | Area | Status / Note |
 | :--- | :--- |
 | **Backend (Phases 0–6)** | Implemented (`engine/`, `apps/api/`, `alembic/`, `taxonomy/`, `templates/resume.typ`, `config/params.yaml`, `.env` + `infra/docker-compose.yml` on port `5433`). |
-| **Test Suite & Gates** | 77 unit/integration tests passing (including Gate 6 end-to-end API, PDF, isolation, and log-PII checks with `FakeLLM`, plus stubbed LLM gateway & pacing tests); 1 optional live-LLM test gated behind `KNAP_RUN_LIVE_LLM=1`. `ruff`, `mypy --strict`, `lint-imports`, Gate 3 ILP benchmark (`200×30` `p95 = 47.27 ms < 50 ms`), and live `uvicorn` + Docker Postgres (`5433`) smoke test (`GET /me` -> `200`) all verified green. Gate 6 live-LLM p95 latency (`< 15s`) remains to be benchmarked. |
-| **Phase 7 (Eval & Tuning)** | Not started (`eval/` golden set, `eval.run` harness, grid search for `beta` and `mu`, and `c0`/layout constant calibration). |
-| **Phases 8–9 (Web UI & Release)** | Not started (`apps/web/` Next.js UI, Playwright E2E, deployment hardening). |
+| **Test Suite & Gates** | 93 unit/integration tests passing (including Gate 6 end-to-end API, PDF, isolation, and log-PII checks with `FakeLLM`, stubbed LLM gateway & pacing tests, and Gate 7 evaluation/metrics tests); 1 optional live-LLM test gated behind `KNAP_RUN_LIVE_LLM=1`. `ruff`, `mypy --strict` (39 files), `lint-imports`, Gate 3 ILP benchmark (`200×30` `p95 = 47.27 ms < 50 ms`), and live `uvicorn` + Docker Postgres (`5433`) smoke test (`GET /me` -> `200`) all verified green. Gate 6 live-LLM p95 latency (`< 15s`) remains to be benchmarked. |
+| **Phase 7 (Eval & Tuning)** | Implemented and Gate 7 passed (`eval/` golden set with 5 profiles across 5 job families, 5 JDs, 650 relevance labels, `eval.run` harness, and grid search parameter tuning in `eval.tune`). Automated CI metrics: NDCG@8 = 0.9303 (target $\ge 0.75$), Recall@10 = 0.9084 (target $\ge 0.85$), must-have coverage = 100% (target $\ge 98\%$), ILP p95 = 9.44 ms (target $< 50$ ms), first-try pass rate = 86.7% (target $\ge 85\%$), invented numbers/tools = 0 (target $0$). Full report in `eval/report.md`. |
+| **Phase 8 (Web UI)** | Stages 8.1–8.6 implemented in `apps/web/` using Vite + React + TypeScript and native API auth. Stage 8.7 (axe a11y audit) and Gate 8 Playwright E2E run remain to be executed. |
+| **Phase 9 (Release)** | Planned (deployment hardening, secrets verification, production backups). |
 | **Design Doc Deviations** | Uses Python `typst` package instead of `typst` CLI, `pypdf` text extraction instead of `pdftotext`, regex tokenizer instead of `spaCy`, and stores PDFs in Postgres `bytea` rather than external object storage. |

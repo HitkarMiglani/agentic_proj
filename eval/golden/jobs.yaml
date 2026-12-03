@@ -1,0 +1,286 @@
+jobs:
+- id: jd_backend
+  title: Senior Backend Engineer
+  company: Apex Cloud Services
+  family: backend
+  seniority: senior
+  requirements:
+  - id: req_be_1
+    jd_id: jd_backend
+    text: Build scalable REST APIs and microservices in Python with FastAPI
+    importance: must
+    mentions: 2
+    skills:
+    - Python
+    - FastAPI
+    - REST APIs
+    - Microservices
+  - id: req_be_2
+    jd_id: jd_backend
+    text: Strong PostgreSQL database design, SQL query optimization, and schema partitioning
+    importance: must
+    mentions: 2
+    skills:
+    - PostgreSQL
+    - SQL
+  - id: req_be_3
+    jd_id: jd_backend
+    text: Deploy containerized applications with Docker and Kubernetes in production
+    importance: must
+    mentions: 1
+    skills:
+    - Docker
+    - Kubernetes
+  - id: req_be_4
+    jd_id: jd_backend
+    text: Asynchronous event-driven architecture using Kafka or distributed message
+      queues
+    importance: must
+    mentions: 1
+    skills:
+    - Kafka
+  - id: req_be_5
+    jd_id: jd_backend
+    text: In-memory caching and session store experience with Redis
+    importance: nice
+    mentions: 1
+    skills:
+    - Redis
+  - id: req_be_6
+    jd_id: jd_backend
+    text: Cloud infrastructure and infrastructure as code using AWS and Terraform
+    importance: nice
+    mentions: 1
+    skills:
+    - AWS
+    - Terraform
+- id: jd_frontend
+  title: Lead Frontend Engineer
+  company: Vanguard Interactive
+  family: frontend
+  seniority: lead
+  requirements:
+  - id: req_fe_1
+    jd_id: jd_frontend
+    text: Architect complex single-page web applications using React and TypeScript
+    importance: must
+    mentions: 2
+    skills:
+    - React
+    - TypeScript
+  - id: req_fe_2
+    jd_id: jd_frontend
+    text: Server-side rendering, routing, and web performance optimization using Next.js
+    importance: must
+    mentions: 2
+    skills:
+    - Next.js
+  - id: req_fe_3
+    jd_id: jd_frontend
+    text: API integration with GraphQL and RESTful backend microservices
+    importance: must
+    mentions: 1
+    skills:
+    - GraphQL
+    - REST APIs
+  - id: req_fe_4
+    jd_id: jd_frontend
+    text: Client-side state management with Redux and accessible responsive UI design
+    importance: must
+    mentions: 1
+    skills:
+    - React
+    - JavaScript
+  - id: req_fe_5
+    jd_id: jd_frontend
+    text: Automated component and integration testing with Jest and Cypress
+    importance: nice
+    mentions: 1
+    skills:
+    - JavaScript
+    - TypeScript
+  - id: req_fe_6
+    jd_id: jd_frontend
+    text: CI/CD automation for frontend build and preview deployment using GitHub
+      Actions
+    importance: nice
+    mentions: 1
+    skills:
+    - GitHub Actions
+    - CI/CD
+- id: jd_devops
+  title: Senior DevOps / Platform Engineer
+  company: Stratus Infrastructure
+  family: devops
+  seniority: senior
+  requirements:
+  - id: req_do_1
+    jd_id: jd_devops
+    text: Production Kubernetes cluster administration, autoscaling, and container
+      orchestration with Docker
+    importance: must
+    mentions: 2
+    skills:
+    - Kubernetes
+    - Docker
+  - id: req_do_2
+    jd_id: jd_devops
+    text: Infrastructure as Code automation and provisioning with Terraform on AWS
+      cloud
+    importance: must
+    mentions: 2
+    skills:
+    - Terraform
+    - AWS
+  - id: req_do_3
+    jd_id: jd_devops
+    text: Design and maintain automated CI/CD deployment pipelines using GitHub Actions
+      or Jenkins
+    importance: must
+    mentions: 1
+    skills:
+    - GitHub Actions
+    - Jenkins
+    - CI/CD
+  - id: req_do_4
+    jd_id: jd_devops
+    text: Centralized logging, observability, and monitoring with Prometheus, Grafana,
+      or Elasticsearch
+    importance: must
+    mentions: 1
+    skills:
+    - Elasticsearch
+  - id: req_do_5
+    jd_id: jd_devops
+    text: Systems scripting and infrastructure automation with Python, Go, or Linux
+      Bash
+    importance: nice
+    mentions: 1
+    skills:
+    - Python
+    - Go
+  - id: req_do_6
+    jd_id: jd_devops
+    text: Database administration, backup automation, and disaster recovery for PostgreSQL
+      on AWS
+    importance: nice
+    mentions: 1
+    skills:
+    - PostgreSQL
+    - AWS
+- id: jd_data
+  title: Senior Data Engineer
+  company: Pinnacle Data Systems
+  family: data
+  seniority: senior
+  requirements:
+  - id: req_da_1
+    jd_id: jd_data
+    text: Build high-throughput distributed data pipelines using Apache Spark and
+      Python
+    importance: must
+    mentions: 2
+    skills:
+    - Spark
+    - Python
+  - id: req_da_2
+    jd_id: jd_data
+    text: Real-time streaming ingestion and message bus architecture using Kafka
+    importance: must
+    mentions: 2
+    skills:
+    - Kafka
+  - id: req_da_3
+    jd_id: jd_data
+    text: Orchestrate complex DAG data workflows and pipelines using Apache Airflow
+    importance: must
+    mentions: 1
+    skills:
+    - Airflow
+    - Python
+  - id: req_da_4
+    jd_id: jd_data
+    text: Data modeling, schema design, and dimensional transformations using SQL
+      and dbt
+    importance: must
+    mentions: 1
+    skills:
+    - SQL
+    - dbt
+    - PostgreSQL
+  - id: req_da_5
+    jd_id: jd_data
+    text: Data manipulation, cleaning, and quality validation using Pandas and NumPy
+    importance: nice
+    mentions: 1
+    skills:
+    - Pandas
+    - NumPy
+    - Python
+  - id: req_da_6
+    jd_id: jd_data
+    text: Cloud data infrastructure provisioning and management on AWS using Terraform
+    importance: nice
+    mentions: 1
+    skills:
+    - AWS
+    - Terraform
+- id: jd_ml
+  title: Senior Machine Learning Engineer
+  company: Cognitive AI Labs
+  family: ml
+  seniority: senior
+  requirements:
+  - id: req_ml_1
+    jd_id: jd_ml
+    text: Develop, train, and fine-tune deep learning models using PyTorch and Python
+    importance: must
+    mentions: 2
+    skills:
+    - PyTorch
+    - Python
+  - id: req_ml_2
+    jd_id: jd_ml
+    text: Build and deploy scalable real-time ML inference APIs using FastAPI and
+      Docker
+    importance: must
+    mentions: 2
+    skills:
+    - FastAPI
+    - Docker
+    - Python
+    - REST APIs
+  - id: req_ml_3
+    jd_id: jd_ml
+    text: Generative AI, Large Language Models (LLMs), RAG, and vector search
+    importance: must
+    mentions: 1
+    skills:
+    - LLMs
+    - Python
+  - id: req_ml_4
+    jd_id: jd_ml
+    text: Classical machine learning, feature engineering, and modeling with scikit-learn
+    importance: must
+    mentions: 1
+    skills:
+    - scikit-learn
+    - Python
+    - Pandas
+  - id: req_ml_5
+    jd_id: jd_ml
+    text: Experiment tracking, model registry, and MLOps lifecycle management with
+      AWS
+    importance: nice
+    mentions: 1
+    skills:
+    - AWS
+    - Python
+  - id: req_ml_6
+    jd_id: jd_ml
+    text: Deploy and orchestrate machine learning container workloads on Kubernetes
+    importance: nice
+    mentions: 1
+    skills:
+    - Kubernetes
+    - Docker

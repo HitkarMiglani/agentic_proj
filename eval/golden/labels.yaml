@@ -1,0 +1,3901 @@
+labels:
+- fact_id: 1
+  requirement_id: req_be_1
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: built high-throughput REST API in Python with FastAPI'
+- fact_id: 2
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 3
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 4
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 5
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 6
+  requirement_id: req_be_1
+  annotator_1: 2
+  annotator_2: 2
+  label: 2
+  note: 'Relevant: Python microservice and REST development'
+- fact_id: 7
+  requirement_id: req_be_1
+  annotator_1: 1
+  annotator_2: 2
+  label: 2
+  note: 'Relevant: Async background handlers for backend APIs'
+- fact_id: 8
+  requirement_id: req_be_1
+  annotator_1: 1
+  annotator_2: 1
+  label: 1
+  note: 'Tangential: Python backend testing'
+- fact_id: 9
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 10
+  requirement_id: req_be_1
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: FastAPI REST integration'
+- fact_id: 11
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 12
+  requirement_id: req_be_1
+  annotator_1: 2
+  annotator_2: 2
+  label: 2
+  note: 'Relevant: Microservices inter-service communication'
+- fact_id: 13
+  requirement_id: req_be_1
+  annotator_1: 1
+  annotator_2: 1
+  label: 1
+  note: 'Tangential: Backend architecture leadership'
+- fact_id: 14
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 15
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 16
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 17
+  requirement_id: req_be_1
+  annotator_1: 1
+  annotator_2: 1
+  label: 1
+  note: 'Tangential: API integration'
+- fact_id: 18
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 19
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 20
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 21
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 22
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 23
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 24
+  requirement_id: req_be_1
+  annotator_1: 1
+  annotator_2: 1
+  label: 1
+  note: 'Tangential: REST API client'
+- fact_id: 25
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 26
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 27
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 28
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 29
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 30
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 31
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 32
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 33
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 34
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 35
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 36
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 37
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 38
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 39
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 40
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 41
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 42
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 43
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 44
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 45
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 46
+  requirement_id: req_be_1
+  annotator_1: 1
+  annotator_2: 1
+  label: 1
+  note: 'Tangential: REST API client ingestion'
+- fact_id: 47
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 48
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 49
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 50
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 51
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 52
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 53
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 54
+  requirement_id: req_be_1
+  annotator_1: 2
+  annotator_2: 3
+  label: 3
+  note: 'Relevant: Scalable FastAPI REST service with Docker'
+- fact_id: 55
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 56
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 57
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 58
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 59
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 60
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 61
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 62
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 63
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 64
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 65
+  requirement_id: req_be_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 1
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 2
+  requirement_id: req_be_2
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: PostgreSQL schema design and table partitioning'
+- fact_id: 3
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 4
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 5
+  requirement_id: req_be_2
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: PostgreSQL slow query optimization with indexes'
+- fact_id: 6
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 7
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 8
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 9
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 10
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 11
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 12
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 13
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 14
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 15
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 16
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 17
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 18
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 19
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 20
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 21
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 22
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 23
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 24
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 25
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 26
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 27
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 28
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 29
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 30
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 31
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 32
+  requirement_id: req_be_2
+  annotator_1: 2
+  annotator_2: 2
+  label: 2
+  note: 'Relevant: PostgreSQL database administration'
+- fact_id: 33
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 34
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 35
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 36
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 37
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 38
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 39
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 40
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 41
+  requirement_id: req_be_2
+  annotator_1: 2
+  annotator_2: 2
+  label: 2
+  note: 'Relevant: PostgreSQL schema and SQL data design'
+- fact_id: 42
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 43
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 44
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 45
+  requirement_id: req_be_2
+  annotator_1: 2
+  annotator_2: 2
+  label: 2
+  note: 'Relevant: PostgreSQL change data capture'
+- fact_id: 46
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 47
+  requirement_id: req_be_2
+  annotator_1: 2
+  annotator_2: 2
+  label: 2
+  note: 'Relevant: SQL materialized views and optimization'
+- fact_id: 48
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 49
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 50
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 51
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 52
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 53
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 54
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 55
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 56
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 57
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 58
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 59
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 60
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 61
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 62
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 63
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 64
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 65
+  requirement_id: req_be_2
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 1
+  requirement_id: req_fe_3
+  annotator_1: 1
+  annotator_2: 1
+  label: 1
+  note: 'Tangential: REST API integration'
+- fact_id: 2
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 3
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 4
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 5
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 6
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 7
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 8
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 9
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 10
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 11
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 12
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 13
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 14
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 15
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 16
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 17
+  requirement_id: req_fe_3
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: GraphQL API integration with TypeScript'
+- fact_id: 18
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 19
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 20
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 21
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 22
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 23
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 24
+  requirement_id: req_fe_3
+  annotator_1: 2
+  annotator_2: 3
+  label: 3
+  note: 'Relevant: RESTful API client integration with TypeScript'
+- fact_id: 25
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 26
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 27
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 28
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 29
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 30
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 31
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 32
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 33
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 34
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 35
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 36
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 37
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 38
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 39
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 40
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 41
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 42
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 43
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 44
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 45
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 46
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 47
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 48
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 49
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 50
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 51
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 52
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 53
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 54
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 55
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 56
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 57
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 58
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 59
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 60
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 61
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 62
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 63
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 64
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 65
+  requirement_id: req_fe_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 1
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 2
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 3
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 4
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 5
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 6
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 7
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 8
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 9
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 10
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 11
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 12
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 13
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 14
+  requirement_id: req_fe_4
+  annotator_1: 2
+  annotator_2: 2
+  label: 2
+  note: 'Relevant: Responsive UI design with React'
+- fact_id: 15
+  requirement_id: req_fe_4
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: Accessible UI design primitives'
+- fact_id: 16
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 17
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 18
+  requirement_id: req_fe_4
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: Client-side state management with Redux and React'
+- fact_id: 19
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 20
+  requirement_id: req_fe_4
+  annotator_1: 2
+  annotator_2: 2
+  label: 2
+  note: 'Relevant: Custom UI hooks and accessibility'
+- fact_id: 21
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 22
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 23
+  requirement_id: req_fe_4
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: Accessible responsive UI design'
+- fact_id: 24
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 25
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 26
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 27
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 28
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 29
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 30
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 31
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 32
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 33
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 34
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 35
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 36
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 37
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 38
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 39
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 40
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 41
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 42
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 43
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 44
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 45
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 46
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 47
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 48
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 49
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 50
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 51
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 52
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 53
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 54
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 55
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 56
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 57
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 58
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 59
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 60
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 61
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 62
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 63
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 64
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 65
+  requirement_id: req_fe_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 1
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 2
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 3
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 4
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 5
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 6
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 7
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 8
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 9
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 10
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 11
+  requirement_id: req_do_4
+  annotator_1: 2
+  annotator_2: 3
+  label: 3
+  note: 'Relevant: Metrics dashboards with Prometheus and Grafana'
+- fact_id: 12
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 13
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 14
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 15
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 16
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 17
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 18
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 19
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 20
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 21
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 22
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 23
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 24
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 25
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 26
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 27
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 28
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 29
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 30
+  requirement_id: req_do_4
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: Elasticsearch log aggregation and APM monitoring'
+- fact_id: 31
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 32
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 33
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 34
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 35
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 36
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 37
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 38
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 39
+  requirement_id: req_do_4
+  annotator_1: 1
+  annotator_2: 2
+  label: 1
+  note: 'Tangential: Observability and incident management'
+- fact_id: 40
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 41
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 42
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 43
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 44
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 45
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 46
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 47
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 48
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 49
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 50
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 51
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 52
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 53
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 54
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 55
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 56
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 57
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 58
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 59
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 60
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 61
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 62
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 63
+  requirement_id: req_do_4
+  annotator_1: 1
+  annotator_2: 2
+  label: 1
+  note: 'Tangential: Prometheus monitoring and alerting'
+- fact_id: 64
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 65
+  requirement_id: req_do_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 1
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 2
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 3
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 4
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 5
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 6
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 7
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 8
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 9
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 10
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 11
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 12
+  requirement_id: req_do_5
+  annotator_1: 2
+  annotator_2: 1
+  label: 1
+  note: 'Tangential: Go systems programming'
+- fact_id: 13
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 14
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 15
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 16
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 17
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 18
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 19
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 20
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 21
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 22
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 23
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 24
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 25
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 26
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 27
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 28
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 29
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 30
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 31
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 32
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 33
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 34
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 35
+  requirement_id: req_do_5
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: Go and Kubernetes infrastructure automation'
+- fact_id: 36
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 37
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 38
+  requirement_id: req_do_5
+  annotator_1: 2
+  annotator_2: 3
+  label: 3
+  note: 'Relevant: Infrastructure scripting with Python and Terraform'
+- fact_id: 39
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 40
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 41
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 42
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 43
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 44
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 45
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 46
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 47
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 48
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 49
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 50
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 51
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 52
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 53
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 54
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 55
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 56
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 57
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 58
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 59
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 60
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 61
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 62
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 63
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 64
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 65
+  requirement_id: req_do_5
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 1
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 2
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 3
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 4
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 5
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 6
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 7
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 8
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 9
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 10
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 11
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 12
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 13
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 14
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 15
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 16
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 17
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 18
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 19
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 20
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 21
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 22
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 23
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 24
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 25
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 26
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 27
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 28
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 29
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 30
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 31
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 32
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 33
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 34
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 35
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 36
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 37
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 38
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 39
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 40
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 41
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 42
+  requirement_id: req_da_3
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: DAG data workflows using Apache Airflow and Python'
+- fact_id: 43
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 44
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 45
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 46
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 47
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 48
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 49
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 50
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 51
+  requirement_id: req_da_3
+  annotator_1: 2
+  annotator_2: 2
+  label: 2
+  note: 'Relevant: Airflow workflow orchestration'
+- fact_id: 52
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 53
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 54
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 55
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 56
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 57
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 58
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 59
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 60
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 61
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 62
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 63
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 64
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 65
+  requirement_id: req_da_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 1
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 2
+  requirement_id: req_da_4
+  annotator_1: 2
+  annotator_2: 2
+  label: 2
+  note: 'Relevant: Relational database design and PostgreSQL'
+- fact_id: 3
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 4
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 5
+  requirement_id: req_da_4
+  annotator_1: 2
+  annotator_2: 2
+  label: 2
+  note: 'Relevant: SQL query optimization'
+- fact_id: 6
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 7
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 8
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 9
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 10
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 11
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 12
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 13
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 14
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 15
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 16
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 17
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 18
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 19
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 20
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 21
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 22
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 23
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 24
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 25
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 26
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 27
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 28
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 29
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 30
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 31
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 32
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 33
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 34
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 35
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 36
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 37
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 38
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 39
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 40
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 41
+  requirement_id: req_da_4
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: Data modeling and dimensional transforms using SQL and dbt'
+- fact_id: 42
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 43
+  requirement_id: req_da_4
+  annotator_1: 2
+  annotator_2: 2
+  label: 2
+  note: 'Relevant: dbt data contract assertions'
+- fact_id: 44
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 45
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 46
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 47
+  requirement_id: req_da_4
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: Custom SQL analytics and database views'
+- fact_id: 48
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 49
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 50
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 51
+  requirement_id: req_da_4
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: dbt and SQL data modeling'
+- fact_id: 52
+  requirement_id: req_da_4
+  annotator_1: 1
+  annotator_2: 1
+  label: 1
+  note: 'Tangential: Data governance standards'
+- fact_id: 53
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 54
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 55
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 56
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 57
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 58
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 59
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 60
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 61
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 62
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 63
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 64
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 65
+  requirement_id: req_da_4
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 1
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 2
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 3
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 4
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 5
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 6
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 7
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 8
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 9
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 10
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 11
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 12
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 13
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 14
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 15
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 16
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 17
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 18
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 19
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 20
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 21
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 22
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 23
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 24
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 25
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 26
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 27
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 28
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 29
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 30
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 31
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 32
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 33
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 34
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 35
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 36
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 37
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 38
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 39
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 40
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 41
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 42
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 43
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 44
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 45
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 46
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 47
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 48
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 49
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 50
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 51
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 52
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 53
+  requirement_id: req_ml_1
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: Deep learning model training and fine-tuning with PyTorch'
+- fact_id: 54
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 55
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 56
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 57
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 58
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 59
+  requirement_id: req_ml_1
+  annotator_1: 2
+  annotator_2: 3
+  label: 3
+  note: 'Relevant: PyTorch deep learning model optimization'
+- fact_id: 60
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 61
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 62
+  requirement_id: req_ml_1
+  annotator_1: 2
+  annotator_2: 2
+  label: 2
+  note: 'Relevant: PyTorch embeddings extraction'
+- fact_id: 63
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 64
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 65
+  requirement_id: req_ml_1
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 1
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 2
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 3
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 4
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 5
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 6
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 7
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 8
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 9
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 10
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 11
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 12
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 13
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 14
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 15
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 16
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 17
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 18
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 19
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 20
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 21
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 22
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 23
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 24
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 25
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 26
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 27
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 28
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 29
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 30
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 31
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 32
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 33
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 34
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 35
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 36
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 37
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 38
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 39
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 40
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 41
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 42
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 43
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 44
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 45
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 46
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 47
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 48
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 49
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 50
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 51
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 52
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 53
+  requirement_id: req_ml_3
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: Transformer language model development'
+- fact_id: 54
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 55
+  requirement_id: req_ml_3
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: Enterprise RAG and LLM semantic search'
+- fact_id: 56
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 57
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 58
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 59
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 60
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 61
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 62
+  requirement_id: req_ml_3
+  annotator_1: 3
+  annotator_2: 3
+  label: 3
+  note: 'Exact match: Vector embeddings and similarity search for LLMs'
+- fact_id: 63
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 64
+  requirement_id: req_ml_3
+  annotator_1: 0
+  annotator_2: 0
+  label: 0
+  note: No strong overlap
+- fact_id: 65
+  requirement_id: req_ml_3
+  annotator_1: 1
+  annotator_2: 1
+  label: 1
+  note: 'Tangential: Prompt evaluation and AI safety standards'

@@ -40,7 +40,7 @@ dev = [
 ]
 
 [tool.setuptools]
-packages = ["engine", "apps", "apps.api"]
+packages = ["engine", "apps", "apps.api", "eval"]
 
 [build-system]
 requires = ["setuptools>=68"]

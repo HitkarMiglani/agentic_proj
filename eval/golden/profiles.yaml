@@ -1,0 +1,1163 @@
+profiles:
+- id: backend_ada
+  name: Ada Backend
+  email: ada.backend@example.test
+  headline: Senior Backend & Distributed Systems Engineer
+  family: backend
+  groups:
+  - id: 1
+    profile_id: backend_ada
+    kind: role
+    title: Senior Backend Engineer
+    org: Acme Cloud Corp
+    period: 2022-2025
+  - id: 2
+    profile_id: backend_ada
+    kind: role
+    title: Backend Engineer
+    org: Initech Systems
+    period: 2020-2022
+  - id: 3
+    profile_id: backend_ada
+    kind: project
+    title: High-Throughput Order Ingestion
+    org: ''
+    period: '2024'
+  facts:
+  - id: 1
+    profile_id: backend_ada
+    group_id: 1
+    action_verb: built
+    what: a high-throughput REST API for orders
+    how: with request caching and async handlers
+    tools:
+    - Python
+    - FastAPI
+    - Redis
+    metric_text: Cut p95 latency from 800ms to 320ms.
+    skills:
+    - python
+    - fastapi
+    - redis
+    - rest
+    text: built a high-throughput REST API for orders with request caching and async
+      handlers using Python, FastAPI, Redis. Cut p95 latency from 800ms to 320ms.
+  - id: 2
+    profile_id: backend_ada
+    group_id: 1
+    action_verb: designed
+    what: a PostgreSQL database schema
+    how: with partitioned tables and connection pooling
+    tools:
+    - PostgreSQL
+    metric_text: Handled 2,000 writes per second without locking.
+    skills:
+    - postgresql
+    - sql
+    text: designed a PostgreSQL database schema with partitioned tables and connection
+      pooling using PostgreSQL. Handled 2,000 writes per second without locking.
+  - id: 3
+    profile_id: backend_ada
+    group_id: 1
+    action_verb: containerized
+    what: backend microservices
+    how: with multi-stage builds and automated CI pipelines
+    tools:
+    - Docker
+    - Kubernetes
+    - GitHub Actions
+    metric_text: Reduced deployment time by 60%.
+    skills:
+    - docker
+    - kubernetes
+    - github-actions
+    - ci-cd
+    text: containerized backend microservices with multi-stage builds and automated
+      CI pipelines using Docker, Kubernetes, GitHub Actions. Reduced deployment time
+      by 60%.
+  - id: 4
+    profile_id: backend_ada
+    group_id: 1
+    action_verb: implemented
+    what: a distributed event consumer
+    how: with idempotent processing and dead-letter queues
+    tools:
+    - Kafka
+    - Python
+    metric_text: Processed 50k order events per minute with zero loss.
+    skills:
+    - kafka
+    - python
+    text: implemented a distributed event consumer with idempotent processing and
+      dead-letter queues using Kafka, Python. Processed 50k order events per minute
+      with zero loss.
+  - id: 5
+    profile_id: backend_ada
+    group_id: 1
+    action_verb: optimized
+    what: slow analytical database queries
+    how: using b-tree indexes and query profiling
+    tools:
+    - PostgreSQL
+    - SQL
+    metric_text: Reduced report generation time by 75%.
+    skills:
+    - postgresql
+    - sql
+    text: optimized slow analytical database queries using b-tree indexes and query
+      profiling using PostgreSQL, SQL. Reduced report generation time by 75%.
+  - id: 6
+    profile_id: backend_ada
+    group_id: 2
+    action_verb: developed
+    what: authentication and authorization services
+    how: with JWT tokens and role-based access control
+    tools:
+    - Python
+    - Flask
+    metric_text: Secured 15 internal services across environments.
+    skills:
+    - python
+    - flask
+    - microservices
+    text: developed authentication and authorization services with JWT tokens and
+      role-based access control using Python, Flask. Secured 15 internal services
+      across environments.
+  - id: 7
+    profile_id: backend_ada
+    group_id: 2
+    action_verb: architected
+    what: asynchronous background queue workers
+    how: with retry policies and rate limiting
+    tools:
+    - Redis
+    - Python
+    metric_text: Reduced API response time by 45%.
+    skills:
+    - redis
+    - python
+    text: architected asynchronous background queue workers with retry policies and
+      rate limiting using Redis, Python. Reduced API response time by 45%.
+  - id: 8
+    profile_id: backend_ada
+    group_id: 2
+    action_verb: automated
+    what: end-to-end integration test suites
+    how: with ephemeral database containers in CI
+    tools:
+    - Python
+    metric_text: Raised test coverage from 60% to 88%.
+    skills:
+    - python
+    text: automated end-to-end integration test suites with ephemeral database containers
+      in CI using Python. Raised test coverage from 60% to 88%.
+  - id: 9
+    profile_id: backend_ada
+    group_id: 2
+    action_verb: provisioned
+    what: cloud infrastructure
+    how: with modular infrastructure as code
+    tools:
+    - AWS
+    - Terraform
+    metric_text: Spun up staging environments in 15 minutes.
+    skills:
+    - aws
+    - terraform
+    text: provisioned cloud infrastructure with modular infrastructure as code using
+      AWS, Terraform. Spun up staging environments in 15 minutes.
+  - id: 10
+    profile_id: backend_ada
+    group_id: 3
+    action_verb: integrated
+    what: third-party payment gateway webhooks
+    how: with signature verification and automatic retries
+    tools:
+    - Python
+    - FastAPI
+    metric_text: Processed $2M in monthly transactions safely.
+    skills:
+    - python
+    - fastapi
+    - rest
+    text: integrated third-party payment gateway webhooks with signature verification
+      and automatic retries using Python, FastAPI. Processed $2M in monthly transactions
+      safely.
+  - id: 11
+    profile_id: backend_ada
+    group_id: 3
+    action_verb: instrumented
+    what: distributed tracing and latency dashboards
+    how: with Prometheus metrics and OpenTelemetry
+    tools:
+    - Prometheus
+    - Grafana
+    metric_text: Decreased mean time to resolution by 40%.
+    skills:
+    - devops
+    text: instrumented distributed tracing and latency dashboards with Prometheus
+      metrics and OpenTelemetry using Prometheus, Grafana. Decreased mean time to
+      resolution by 40%.
+  - id: 12
+    profile_id: backend_ada
+    group_id: 3
+    action_verb: built
+    what: binary RPC communication interfaces
+    how: for internal low-latency microservices
+    tools:
+    - Go
+    metric_text: Reduced payload serialization overhead by 50%.
+    skills:
+    - go
+    - microservices
+    text: built binary RPC communication interfaces for internal low-latency microservices
+      using Go. Reduced payload serialization overhead by 50%.
+  - id: 13
+    profile_id: backend_ada
+    group_id: 1
+    action_verb: led
+    what: technical architecture reviews and sprint planning
+    how: while mentoring 3 junior backend developers
+    tools: []
+    metric_text: Shipped 4 major releases on schedule.
+    skills:
+    - practices
+    text: led technical architecture reviews and sprint planning while mentoring 3
+      junior backend developers. Shipped 4 major releases on schedule.
+- id: frontend_charlie
+  name: Charlie Frontend
+  email: charlie.frontend@example.test
+  headline: Lead Frontend Engineer & Design Systems Architect
+  family: frontend
+  groups:
+  - id: 4
+    profile_id: frontend_charlie
+    kind: role
+    title: Senior Frontend Engineer
+    org: Nova Web Labs
+    period: 2022-2025
+  - id: 5
+    profile_id: frontend_charlie
+    kind: role
+    title: UI Developer
+    org: PixelCraft Studio
+    period: 2020-2022
+  - id: 6
+    profile_id: frontend_charlie
+    kind: project
+    title: Accessible Design System
+    org: ''
+    period: '2023'
+  facts:
+  - id: 14
+    profile_id: frontend_charlie
+    group_id: 4
+    action_verb: built
+    what: a responsive web application dashboard
+    how: with interactive charts and real-time streaming updates
+    tools:
+    - React
+    - TypeScript
+    - Next.js
+    metric_text: Improved user engagement by 35%.
+    skills:
+    - react
+    - typescript
+    - nextjs
+    text: built a responsive web application dashboard with interactive charts and
+      real-time streaming updates using React, TypeScript, Next.js. Improved user
+      engagement by 35%.
+  - id: 15
+    profile_id: frontend_charlie
+    group_id: 4
+    action_verb: architected
+    what: a reusable component library
+    how: with accessible UI primitives and design tokens
+    tools:
+    - React
+    - TypeScript
+    metric_text: Adopted by 6 product teams across the organization.
+    skills:
+    - react
+    - typescript
+    text: architected a reusable component library with accessible UI primitives and
+      design tokens using React, TypeScript. Adopted by 6 product teams across the
+      organization.
+  - id: 16
+    profile_id: frontend_charlie
+    group_id: 4
+    action_verb: optimized
+    what: client-side bundle size and tree shaking
+    how: through dynamic code splitting and asset compression
+    tools:
+    - Next.js
+    metric_text: Reduced initial page load time from 3.8s to 1.2s.
+    skills:
+    - nextjs
+    - javascript
+    text: optimized client-side bundle size and tree shaking through dynamic code
+      splitting and asset compression using Next.js. Reduced initial page load time
+      from 3.8s to 1.2s.
+  - id: 17
+    profile_id: frontend_charlie
+    group_id: 4
+    action_verb: integrated
+    what: GraphQL queries and mutations
+    how: with normalized client caching and optimistic UI updates
+    tools:
+    - GraphQL
+    - TypeScript
+    metric_text: Decreased over-fetching network requests by 55%.
+    skills:
+    - graphql
+    - typescript
+    text: integrated GraphQL queries and mutations with normalized client caching
+      and optimistic UI updates using GraphQL, TypeScript. Decreased over-fetching
+      network requests by 55%.
+  - id: 18
+    profile_id: frontend_charlie
+    group_id: 4
+    action_verb: implemented
+    what: complex client-side state management
+    how: with immutable store patterns and selectors
+    tools:
+    - React
+    metric_text: Eliminated redundant API fetches across 12 application views.
+    skills:
+    - react
+    - javascript
+    text: implemented complex client-side state management with immutable store patterns
+      and selectors using React. Eliminated redundant API fetches across 12 application
+      views.
+  - id: 19
+    profile_id: frontend_charlie
+    group_id: 5
+    action_verb: created
+    what: automated visual regression and unit tests
+    how: covering critical user checkout flows
+    tools:
+    - Jest
+    metric_text: Caught 28 UI regressions before reaching production.
+    skills:
+    - javascript
+    - typescript
+    text: created automated visual regression and unit tests covering critical user
+      checkout flows using Jest. Caught 28 UI regressions before reaching production.
+  - id: 20
+    profile_id: frontend_charlie
+    group_id: 5
+    action_verb: developed
+    what: dynamic form builders with custom validation hooks
+    how: supporting multi-step customer onboarding
+    tools:
+    - React
+    - TypeScript
+    metric_text: Reduced form completion drop-off by 20%.
+    skills:
+    - react
+    - typescript
+    text: developed dynamic form builders with custom validation hooks supporting
+      multi-step customer onboarding using React, TypeScript. Reduced form completion
+      drop-off by 20%.
+  - id: 21
+    profile_id: frontend_charlie
+    group_id: 5
+    action_verb: built
+    what: server-rendered marketing landing pages
+    how: with dynamic OpenGraph and structured SEO metadata
+    tools:
+    - Next.js
+    - Node.js
+    metric_text: Increased organic search traffic by 40%.
+    skills:
+    - nextjs
+    - nodejs
+    text: built server-rendered marketing landing pages with dynamic OpenGraph and
+      structured SEO metadata using Next.js, Node.js. Increased organic search traffic
+      by 40%.
+  - id: 22
+    profile_id: frontend_charlie
+    group_id: 5
+    action_verb: migrated
+    what: a legacy JavaScript single-page application
+    how: to strict TypeScript with automated type checking
+    tools:
+    - TypeScript
+    - React
+    metric_text: Reduced runtime client exceptions by 90%.
+    skills:
+    - typescript
+    - react
+    text: migrated a legacy JavaScript single-page application to strict TypeScript
+      with automated type checking using TypeScript, React. Reduced runtime client
+      exceptions by 90%.
+  - id: 23
+    profile_id: frontend_charlie
+    group_id: 6
+    action_verb: refactored
+    what: web navigation and input components
+    how: to conform with WCAG 2.1 AA keyboard and screen reader standards
+    tools: []
+    metric_text: Passed third-party accessibility audit with 0 violations.
+    skills:
+    - javascript
+    text: refactored web navigation and input components to conform with WCAG 2.1
+      AA keyboard and screen reader standards. Passed third-party accessibility audit
+      with 0 violations.
+  - id: 24
+    profile_id: frontend_charlie
+    group_id: 6
+    action_verb: connected
+    what: single-page application to RESTful endpoints
+    how: using strongly typed API client wrappers with retry interceptors
+    tools:
+    - TypeScript
+    metric_text: Streamlined error recovery across all user sessions.
+    skills:
+    - typescript
+    - rest
+    text: connected single-page application to RESTful endpoints using strongly typed
+      API client wrappers with retry interceptors using TypeScript. Streamlined error
+      recovery across all user sessions.
+  - id: 25
+    profile_id: frontend_charlie
+    group_id: 6
+    action_verb: established
+    what: frontend preview deployment workflows
+    how: with automated bundle analysis on pull requests
+    tools:
+    - GitHub Actions
+    metric_text: Cut pull request review cycles by 30%.
+    skills:
+    - github-actions
+    - ci-cd
+    text: established frontend preview deployment workflows with automated bundle
+      analysis on pull requests using GitHub Actions. Cut pull request review cycles
+      by 30%.
+  - id: 26
+    profile_id: frontend_charlie
+    group_id: 4
+    action_verb: mentored
+    what: junior frontend engineers
+    how: through bi-weekly code quality workshops and pairing
+    tools: []
+    metric_text: Improved team delivery velocity by 15%.
+    skills:
+    - practices
+    text: mentored junior frontend engineers through bi-weekly code quality workshops
+      and pairing. Improved team delivery velocity by 15%.
+- id: devops_evan
+  name: Evan DevOps
+  email: evan.devops@example.test
+  headline: Staff Platform & SRE Engineer
+  family: devops
+  groups:
+  - id: 7
+    profile_id: devops_evan
+    kind: role
+    title: Staff Platform Engineer
+    org: CloudScale Systems
+    period: 2022-2025
+  - id: 8
+    profile_id: devops_evan
+    kind: role
+    title: DevOps Engineer
+    org: InfraOps Corp
+    period: 2020-2022
+  - id: 9
+    profile_id: devops_evan
+    kind: project
+    title: Zero-Downtime Multi-Region Migration
+    org: ''
+    period: '2024'
+  facts:
+  - id: 27
+    profile_id: devops_evan
+    group_id: 7
+    action_verb: architected
+    what: multi-tenant production Kubernetes clusters
+    how: with automated horizontal pod autoscaling and network policies
+    tools:
+    - Kubernetes
+    - Docker
+    - AWS
+    metric_text: Maintained 99.99% service uptime across 120 services.
+    skills:
+    - kubernetes
+    - docker
+    - aws
+    text: architected multi-tenant production Kubernetes clusters with automated horizontal
+      pod autoscaling and network policies using Kubernetes, Docker, AWS. Maintained
+      99.99% service uptime across 120 services.
+  - id: 28
+    profile_id: devops_evan
+    group_id: 7
+    action_verb: automated
+    what: cloud infrastructure provisioning and state locking
+    how: using modular reusable templates
+    tools:
+    - Terraform
+    - AWS
+    metric_text: Reduced infrastructure drift and provisioning time by 80%.
+    skills:
+    - terraform
+    - aws
+    text: automated cloud infrastructure provisioning and state locking using modular
+      reusable templates using Terraform, AWS. Reduced infrastructure drift and provisioning
+      time by 80%.
+  - id: 29
+    profile_id: devops_evan
+    group_id: 7
+    action_verb: constructed
+    what: automated CI/CD deployment pipelines
+    how: with progressive canary rollouts and automated rollbacks
+    tools:
+    - GitHub Actions
+    - Docker
+    - Kubernetes
+    metric_text: Enabled 10 deployments per day with zero downtime.
+    skills:
+    - github-actions
+    - docker
+    - kubernetes
+    - ci-cd
+    text: constructed automated CI/CD deployment pipelines with progressive canary
+      rollouts and automated rollbacks using GitHub Actions, Docker, Kubernetes. Enabled
+      10 deployments per day with zero downtime.
+  - id: 30
+    profile_id: devops_evan
+    group_id: 7
+    action_verb: configured
+    what: centralized cluster log aggregation and alerting
+    how: with structured index lifecycles and retention rules
+    tools:
+    - Elasticsearch
+    metric_text: Reduced mean time to detect incidents from 45m to 4m.
+    skills:
+    - elasticsearch
+    - devops
+    text: configured centralized cluster log aggregation and alerting with structured
+      index lifecycles and retention rules using Elasticsearch. Reduced mean time
+      to detect incidents from 45m to 4m.
+  - id: 31
+    profile_id: devops_evan
+    group_id: 7
+    action_verb: implemented
+    what: cluster secrets management and zero-trust mutual TLS
+    how: with automated certificate rotation
+    tools:
+    - Kubernetes
+    metric_text: Secured credentials across 4 production environments.
+    skills:
+    - kubernetes
+    - devops
+    text: implemented cluster secrets management and zero-trust mutual TLS with automated
+      certificate rotation using Kubernetes. Secured credentials across 4 production
+      environments.
+  - id: 32
+    profile_id: devops_evan
+    group_id: 8
+    action_verb: created
+    what: automated database backup and disaster recovery playbooks
+    how: with point-in-time recovery testing
+    tools:
+    - AWS
+    - PostgreSQL
+    metric_text: Lowered recovery point objective to under 5 minutes.
+    skills:
+    - aws
+    - postgresql
+    text: created automated database backup and disaster recovery playbooks with point-in-time
+      recovery testing using AWS, PostgreSQL. Lowered recovery point objective to
+      under 5 minutes.
+  - id: 33
+    profile_id: devops_evan
+    group_id: 8
+    action_verb: automated
+    what: container image vulnerability scanning and compliance checks
+    how: in CI pipelines before registry push
+    tools:
+    - Jenkins
+    - Docker
+    metric_text: Prevented 15 critical CVEs from reaching production.
+    skills:
+    - jenkins
+    - docker
+    - ci-cd
+    text: automated container image vulnerability scanning and compliance checks in
+      CI pipelines before registry push using Jenkins, Docker. Prevented 15 critical
+      CVEs from reaching production.
+  - id: 34
+    profile_id: devops_evan
+    group_id: 8
+    action_verb: managed
+    what: hybrid cloud VPC networking and peering connections
+    how: with secure transit gateways and egress filters
+    tools:
+    - AWS
+    - Terraform
+    metric_text: Interconnected 8 private cloud networks securely.
+    skills:
+    - aws
+    - terraform
+    text: managed hybrid cloud VPC networking and peering connections with secure
+      transit gateways and egress filters using AWS, Terraform. Interconnected 8 private
+      cloud networks securely.
+  - id: 35
+    profile_id: devops_evan
+    group_id: 8
+    action_verb: developed
+    what: custom Kubernetes operators and internal CLI tooling
+    how: for automated developer namespace provisioning
+    tools:
+    - Go
+    - Kubernetes
+    metric_text: Shortened developer onboarding time from 3 days to 1 hour.
+    skills:
+    - go
+    - kubernetes
+    text: developed custom Kubernetes operators and internal CLI tooling for automated
+      developer namespace provisioning using Go, Kubernetes. Shortened developer onboarding
+      time from 3 days to 1 hour.
+  - id: 36
+    profile_id: devops_evan
+    group_id: 9
+    action_verb: migrated
+    what: legacy on-premise virtual machines
+    how: to containerized cloud workloads with zero downtime
+    tools:
+    - Docker
+    - AWS
+    - Terraform
+    metric_text: Decreased annual hosting costs by 35%.
+    skills:
+    - docker
+    - aws
+    - terraform
+    text: migrated legacy on-premise virtual machines to containerized cloud workloads
+      with zero downtime using Docker, AWS, Terraform. Decreased annual hosting costs
+      by 35%.
+  - id: 37
+    profile_id: devops_evan
+    group_id: 9
+    action_verb: engineered
+    what: blue-green deployment strategies for stateful services
+    how: with health-check verification and automated traffic shifting
+    tools:
+    - Kubernetes
+    metric_text: Eliminated deployment-related service disruptions.
+    skills:
+    - kubernetes
+    - devops
+    text: engineered blue-green deployment strategies for stateful services with health-check
+      verification and automated traffic shifting using Kubernetes. Eliminated deployment-related
+      service disruptions.
+  - id: 38
+    profile_id: devops_evan
+    group_id: 9
+    action_verb: wrote
+    what: infrastructure compliance tests and drift detection scripts
+    how: running scheduled checks against cloud state
+    tools:
+    - Python
+    - Terraform
+    metric_text: Enforced tagging compliance on 100% of cloud resources.
+    skills:
+    - python
+    - terraform
+    text: wrote infrastructure compliance tests and drift detection scripts running
+      scheduled checks against cloud state using Python, Terraform. Enforced tagging
+      compliance on 100% of cloud resources.
+  - id: 39
+    profile_id: devops_evan
+    group_id: 7
+    action_verb: led
+    what: blameless post-mortem reviews and on-call rotation improvements
+    how: establishing SLO and error budget policies
+    tools: []
+    metric_text: Decreased repeat infrastructure incidents by 50%.
+    skills:
+    - practices
+    text: led blameless post-mortem reviews and on-call rotation improvements establishing
+      SLO and error budget policies. Decreased repeat infrastructure incidents by
+      50%.
+- id: data_george
+  name: George Data
+  email: george.data@example.test
+  headline: Lead Data & Streaming Platform Engineer
+  family: data
+  groups:
+  - id: 10
+    profile_id: data_george
+    kind: role
+    title: Senior Data Engineer
+    org: DataFlow Analytics
+    period: 2022-2025
+  - id: 11
+    profile_id: data_george
+    kind: role
+    title: ETL Developer
+    org: MetricPulse
+    period: 2020-2022
+  - id: 12
+    profile_id: data_george
+    kind: project
+    title: Real-time Event Lakehouse
+    org: ''
+    period: '2024'
+  facts:
+  - id: 40
+    profile_id: data_george
+    group_id: 10
+    action_verb: engineered
+    what: real-time distributed streaming data pipelines
+    how: with schema registry validation and checkpointing
+    tools:
+    - Spark
+    - Kafka
+    - Python
+    metric_text: Ingested and transformed 100M events daily with sub-second latency.
+    skills:
+    - spark
+    - kafka
+    - python
+    text: engineered real-time distributed streaming data pipelines with schema registry
+      validation and checkpointing using Spark, Kafka, Python. Ingested and transformed
+      100M events daily with sub-second latency.
+  - id: 41
+    profile_id: data_george
+    group_id: 10
+    action_verb: designed
+    what: scalable dimensional data warehouse marts
+    how: with automated incremental builds and surrogate key hashing
+    tools:
+    - SQL
+    - PostgreSQL
+    - dbt
+    metric_text: Accelerated analytics query performance by 4x.
+    skills:
+    - sql
+    - postgresql
+    - dbt
+    text: designed scalable dimensional data warehouse marts with automated incremental
+      builds and surrogate key hashing using SQL, PostgreSQL, dbt. Accelerated analytics
+      query performance by 4x.
+  - id: 42
+    profile_id: data_george
+    group_id: 10
+    action_verb: orchestrated
+    what: complex DAG workflows and data dependencies
+    how: with dynamic task mapping and automated alerting
+    tools:
+    - Airflow
+    - Python
+    metric_text: Monitored 80 daily batch jobs with 99.8% on-time completion.
+    skills:
+    - airflow
+    - python
+    text: orchestrated complex DAG workflows and data dependencies with dynamic task
+      mapping and automated alerting using Airflow, Python. Monitored 80 daily batch
+      jobs with 99.8% on-time completion.
+  - id: 43
+    profile_id: data_george
+    group_id: 10
+    action_verb: developed
+    what: automated data quality validation assertions
+    how: running pre-ingestion anomaly checks and schema contract tests
+    tools:
+    - Python
+    - Pandas
+    - dbt
+    metric_text: Caught 45 schema mismatches and prevented bad data ingestion.
+    skills:
+    - python
+    - pandas
+    - dbt
+    text: developed automated data quality validation assertions running pre-ingestion
+      anomaly checks and schema contract tests using Python, Pandas, dbt. Caught 45
+      schema mismatches and prevented bad data ingestion.
+  - id: 44
+    profile_id: data_george
+    group_id: 10
+    action_verb: optimized
+    what: slow Spark transformations and shuffle partitioning
+    how: through broadcast joins and memory tuning
+    tools:
+    - Spark
+    - AWS
+    metric_text: Reduced cluster compute spend by $15k per month.
+    skills:
+    - spark
+    - aws
+    text: optimized slow Spark transformations and shuffle partitioning through broadcast
+      joins and memory tuning using Spark, AWS. Reduced cluster compute spend by $15k
+      per month.
+  - id: 45
+    profile_id: data_george
+    group_id: 11
+    action_verb: implemented
+    what: change data capture (CDC) database replication
+    how: from transactional tables to analytical object storage
+    tools:
+    - Kafka
+    - PostgreSQL
+    metric_text: Kept analytical replicas synchronized within 10 seconds.
+    skills:
+    - kafka
+    - postgresql
+    text: implemented change data capture (CDC) database replication from transactional
+      tables to analytical object storage using Kafka, PostgreSQL. Kept analytical
+      replicas synchronized within 10 seconds.
+  - id: 46
+    profile_id: data_george
+    group_id: 11
+    action_verb: automated
+    what: SaaS third-party API data feed extraction
+    how: with containerized connector tasks and rate-limit backoff
+    tools:
+    - Python
+    - Docker
+    metric_text: Loaded 20+ SaaS data sources into central lakehouse.
+    skills:
+    - python
+    - docker
+    - rest
+    text: automated SaaS third-party API data feed extraction with containerized connector
+      tasks and rate-limit backoff using Python, Docker. Loaded 20+ SaaS data sources
+      into central lakehouse.
+  - id: 47
+    profile_id: data_george
+    group_id: 11
+    action_verb: created
+    what: custom SQL analytics tables and materialized views
+    how: for automated revenue recognition and financial reporting
+    tools:
+    - SQL
+    - PostgreSQL
+    metric_text: Cut month-end reporting close cycle from 5 days to 4 hours.
+    skills:
+    - sql
+    - postgresql
+    text: created custom SQL analytics tables and materialized views for automated
+      revenue recognition and financial reporting using SQL, PostgreSQL. Cut month-end
+      reporting close cycle from 5 days to 4 hours.
+  - id: 48
+    profile_id: data_george
+    group_id: 12
+    action_verb: deployed
+    what: cloud data infrastructure
+    how: using infrastructure as code with least-privilege IAM roles
+    tools:
+    - AWS
+    - Terraform
+    - Python
+    metric_text: Automated data platform provisioning across 3 regions.
+    skills:
+    - aws
+    - terraform
+    - python
+    text: deployed cloud data infrastructure using infrastructure as code with least-privilege
+      IAM roles using AWS, Terraform, Python. Automated data platform provisioning
+      across 3 regions.
+  - id: 49
+    profile_id: data_george
+    group_id: 12
+    action_verb: maintained
+    what: columnar table compaction and retention lifecycle policies
+    how: for multi-terabyte parquet datasets
+    tools:
+    - Spark
+    - AWS
+    metric_text: Reduced cloud storage footprint by 45%.
+    skills:
+    - spark
+    - aws
+    text: maintained columnar table compaction and retention lifecycle policies for
+      multi-terabyte parquet datasets using Spark, AWS. Reduced cloud storage footprint
+      by 45%.
+  - id: 50
+    profile_id: data_george
+    group_id: 12
+    action_verb: built
+    what: data preparation and feature transformation scripts
+    how: for analytics and predictive modeling pipelines
+    tools:
+    - Python
+    - Pandas
+    - NumPy
+    metric_text: Supported 8 business analyst teams with clean datasets.
+    skills:
+    - python
+    - pandas
+    - numpy
+    text: built data preparation and feature transformation scripts for analytics
+      and predictive modeling pipelines using Python, Pandas, NumPy. Supported 8 business
+      analyst teams with clean datasets.
+  - id: 51
+    profile_id: data_george
+    group_id: 11
+    action_verb: migrated
+    what: legacy stored procedures to modular data models
+    how: with automated regression testing in CI
+    tools:
+    - dbt
+    - SQL
+    - Airflow
+    metric_text: Retired 4 aging database servers safely.
+    skills:
+    - dbt
+    - sql
+    - airflow
+    text: migrated legacy stored procedures to modular data models with automated
+      regression testing in CI using dbt, SQL, Airflow. Retired 4 aging database servers
+      safely.
+  - id: 52
+    profile_id: data_george
+    group_id: 10
+    action_verb: established
+    what: data governance and automated data lineage standards
+    how: across all production data pipelines
+    tools: []
+    metric_text: Increased data discovery efficiency by 50%.
+    skills:
+    - practices
+    text: established data governance and automated data lineage standards across
+      all production data pipelines. Increased data discovery efficiency by 50%.
+- id: ml_ian
+  name: Ian ML
+  email: ian.ml@example.test
+  headline: Senior Machine Learning & Generative AI Engineer
+  family: ml
+  groups:
+  - id: 13
+    profile_id: ml_ian
+    kind: role
+    title: Senior Machine Learning Engineer
+    org: NeuralWorks AI
+    period: 2022-2025
+  - id: 14
+    profile_id: ml_ian
+    kind: role
+    title: Data Scientist & ML Developer
+    org: Predictive Labs
+    period: 2020-2022
+  - id: 15
+    profile_id: ml_ian
+    kind: project
+    title: Enterprise RAG & LLM Assistant
+    org: ''
+    period: '2024'
+  facts:
+  - id: 53
+    profile_id: ml_ian
+    group_id: 13
+    action_verb: trained
+    what: domain-specific transformer language models
+    how: with mixed-precision distributed training and custom loss functions
+    tools:
+    - PyTorch
+    - Python
+    metric_text: Outperformed baseline classification accuracy by 14%.
+    skills:
+    - pytorch
+    - python
+    - llm
+    text: trained domain-specific transformer language models with mixed-precision
+      distributed training and custom loss functions using PyTorch, Python. Outperformed
+      baseline classification accuracy by 14%.
+  - id: 54
+    profile_id: ml_ian
+    group_id: 13
+    action_verb: engineered
+    what: real-time model inference microservices
+    how: with dynamic GPU request batching and async concurrency
+    tools:
+    - FastAPI
+    - Docker
+    - PyTorch
+    metric_text: Handled 1,500 requests per second with p95 latency under 45ms.
+    skills:
+    - fastapi
+    - docker
+    - pytorch
+    - rest
+    text: engineered real-time model inference microservices with dynamic GPU request
+      batching and async concurrency using FastAPI, Docker, PyTorch. Handled 1,500
+      requests per second with p95 latency under 45ms.
+  - id: 55
+    profile_id: ml_ian
+    group_id: 13
+    action_verb: developed
+    what: an enterprise retrieval-augmented generation (RAG) system
+    how: with semantic hybrid search and reranking
+    tools:
+    - LLMs
+    - Python
+    - Redis
+    metric_text: Improved response context retrieval accuracy to 92%.
+    skills:
+    - llm
+    - python
+    - redis
+    text: developed an enterprise retrieval-augmented generation (RAG) system with
+      semantic hybrid search and reranking using LLMs, Python, Redis. Improved response
+      context retrieval accuracy to 92%.
+  - id: 56
+    profile_id: ml_ian
+    group_id: 13
+    action_verb: built
+    what: automated model training and evaluation pipelines
+    how: with stratified cross-validation and drift monitoring
+    tools:
+    - scikit-learn
+    - Python
+    - Docker
+    metric_text: Automated weekly retraining for fraud detection.
+    skills:
+    - scikit-learn
+    - python
+    - docker
+    text: built automated model training and evaluation pipelines with stratified
+      cross-validation and drift monitoring using scikit-learn, Python, Docker. Automated
+      weekly retraining for fraud detection.
+  - id: 57
+    profile_id: ml_ian
+    group_id: 14
+    action_verb: implemented
+    what: experiment tracking and model registry workflows
+    how: with automated artifact versioning and metric logging
+    tools:
+    - AWS
+    - Python
+    metric_text: Tracked 200+ experiments across 5 research engineers.
+    skills:
+    - aws
+    - python
+    text: implemented experiment tracking and model registry workflows with automated
+      artifact versioning and metric logging using AWS, Python. Tracked 200+ experiments
+      across 5 research engineers.
+  - id: 58
+    profile_id: ml_ian
+    group_id: 14
+    action_verb: designed
+    what: feature engineering and data preprocessing pipelines
+    how: handling missing values, categorical encoding, and scaling
+    tools:
+    - Python
+    - Pandas
+    - NumPy
+    metric_text: Extracted 85 predictive features from raw user clickstreams.
+    skills:
+    - python
+    - pandas
+    - numpy
+    text: designed feature engineering and data preprocessing pipelines handling missing
+      values, categorical encoding, and scaling using Python, Pandas, NumPy. Extracted
+      85 predictive features from raw user clickstreams.
+  - id: 59
+    profile_id: ml_ian
+    group_id: 14
+    action_verb: optimized
+    what: deep learning model inference
+    how: through post-training quantization and ONNX runtime acceleration
+    tools:
+    - PyTorch
+    - Python
+    metric_text: Decreased model memory footprint by 70% and latency by 3x.
+    skills:
+    - pytorch
+    - python
+    text: optimized deep learning model inference through post-training quantization
+      and ONNX runtime acceleration using PyTorch, Python. Decreased model memory
+      footprint by 70% and latency by 3x.
+  - id: 60
+    profile_id: ml_ian
+    group_id: 15
+    action_verb: deployed
+    what: containerized ML inference workloads
+    how: to Kubernetes with rolling updates and automated canary verification
+    tools:
+    - Kubernetes
+    - Docker
+    metric_text: Maintained continuous zero-downtime model deployments.
+    skills:
+    - kubernetes
+    - docker
+    text: deployed containerized ML inference workloads to Kubernetes with rolling
+      updates and automated canary verification using Kubernetes, Docker. Maintained
+      continuous zero-downtime model deployments.
+  - id: 61
+    profile_id: ml_ian
+    group_id: 15
+    action_verb: conducted
+    what: statistical offline and online A/B testing
+    how: for production recommendation algorithms
+    tools:
+    - Python
+    - SQL
+    metric_text: Lifted user click-through rate by 8.5% in production.
+    skills:
+    - python
+    - sql
+    text: conducted statistical offline and online A/B testing for production recommendation
+      algorithms using Python, SQL. Lifted user click-through rate by 8.5% in production.
+  - id: 62
+    profile_id: ml_ian
+    group_id: 15
+    action_verb: integrated
+    what: vector database embeddings indexing for 5M documents
+    how: with approximate nearest neighbor search
+    tools:
+    - Python
+    - PyTorch
+    metric_text: Accelerated similarity retrieval latency by 8x.
+    skills:
+    - python
+    - pytorch
+    text: integrated vector database embeddings indexing for 5M documents with approximate
+      nearest neighbor search using Python, PyTorch. Accelerated similarity retrieval
+      latency by 8x.
+  - id: 63
+    profile_id: ml_ian
+    group_id: 14
+    action_verb: instrumented
+    what: continuous data and prediction drift monitoring
+    how: emitting real-time Prometheus alert metrics on distribution shift
+    tools:
+    - Python
+    metric_text: Detected feature distribution drift within 1 hour.
+    skills:
+    - python
+    - devops
+    text: instrumented continuous data and prediction drift monitoring emitting real-time
+      Prometheus alert metrics on distribution shift using Python. Detected feature
+      distribution drift within 1 hour.
+  - id: 64
+    profile_id: ml_ian
+    group_id: 14
+    action_verb: trained
+    what: gradient boosting classification models
+    how: with Bayesian hyperparameter optimization and feature pruning
+    tools:
+    - scikit-learn
+    - Python
+    metric_text: Achieved 0.89 ROC-AUC on holdout validation data.
+    skills:
+    - scikit-learn
+    - python
+    text: trained gradient boosting classification models with Bayesian hyperparameter
+      optimization and feature pruning using scikit-learn, Python. Achieved 0.89 ROC-AUC
+      on holdout validation data.
+  - id: 65
+    profile_id: ml_ian
+    group_id: 13
+    action_verb: published
+    what: responsible AI guidelines and prompt evaluation standards
+    how: establishing toxicity checks and hallucination guardrails
+    tools: []
+    metric_text: Standardized ML deployment safety checklist company-wide.
+    skills:
+    - practices
+    text: published responsible AI guidelines and prompt evaluation standards establishing
+      toxicity checks and hallucination guardrails. Standardized ML deployment safety
+      checklist company-wide.

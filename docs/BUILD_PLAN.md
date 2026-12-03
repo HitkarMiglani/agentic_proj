@@ -83,6 +83,8 @@ Source: `KnapResume_v3_Embedding_ILP_Build_Plan.docx` (formulas, parameters) and
 **Gate 6 (backend complete):** end-to-end API test passes; p95 generation < 15 s on fixtures; no seeded PII or fact text appears in captured logs.
 
 ### Phase 7 — Evaluation and tuning
+**Progress:** Completed (7.1, 7.2, 7.3 and Gate 7 passed). Synthetic golden dataset with 5 profiles across 5 job families, 5 JDs, 650 relevance labels, and rewrite validation suite committed under `eval/`. Evaluation harness `python -m eval.run` and grid search tuning `eval/tune.py` operational with all gates passing (`eval/report.md`).
+
 | Stage | Work | Done when |
 | --- | --- | --- |
 | 7.1 Golden set | Synthetic profiles and JDs with relevance labels (scale to what you can label) | Labels committed under `eval/` |
